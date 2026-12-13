@@ -1,0 +1,2302 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fawaz bin Mohammed Al-Fawaz — Industrial Statesman &amp; Multi-Board Chairman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#091324',
+              900: '#0F1E36',
+              800: '#162A4A',
+              700: '#1E3A63'
+            },
+            gold: {
+              DEFAULT: '#B89552',
+              light: '#D4B77A',
+              pale: '#F6F1E5',
+              dark: '#937338'
+            },
+            teal: {
+              esg: '#127475',
+              light: '#E6F3F3'
+            },
+            ivory: '#F8F9FA'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            arabic: ['"IBM Plex Sans Arabic"', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --navy: #0F1E36;
+      --gold: #B89552;
+      --teal: #127475;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #1A2433;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    html[dir="rtl"] body,
+    html[dir="rtl"] .font-serif,
+    html[dir="rtl"] h1,
+    html[dir="rtl"] h2,
+    html[dir="rtl"] h3,
+    html[dir="rtl"] h4 {
+      font-family: 'IBM Plex Sans Arabic', sans-serif !important;
+      letter-spacing: 0 !important;
+    }
+    .gold-rule {
+      height: 1px;
+      background: linear-gradient(90deg, rgba(184,149,82,0.15) 0%, rgba(184,149,82,0.75) 50%, rgba(184,149,82,0.15) 100%);
+    }
+    .nav-link {
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      right: 0;
+      height: 1.5px;
+      background-color: #B89552;
+      transform: scaleX(0);
+      transition: transform 0.25s ease;
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      transform: scaleX(1);
+    }
+    .hero-backdrop {
+      background-size: cover;
+      background-position: center;
+    }
+    .card-elevated {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .card-elevated:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px -12px rgba(15, 30, 54, 0.12);
+      border-color: rgba(184, 149, 82, 0.55);
+    }
+    .monogram-frame {
+      background: radial-gradient(circle at 30% 20%, rgba(212,183,122,0.16), rgba(15,30,54,0.92) 72%);
+    }
+    @media print {
+      body > *:not(#pressBioModal) {
+        display: none !important;
+      }
+      #pressBioModal {
+        position: static !important;
+        background: white !important;
+        padding: 0 !important;
+        display: block !important;
+      }
+      #pressBioModal .no-print {
+        display: none !important;
+      }
+      #pressBioModal .print-sheet {
+        box-shadow: none !important;
+        border: none !important;
+        max-height: none !important;
+        overflow: visible !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold/20 selection:text-navy-900">
+
+  <!-- Sticky Executive Navigation -->
+  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 bg-navy-950/92 backdrop-blur-md border-b border-gold/20 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <!-- Brand Monogram -->
+        <a href="#home" class="flex items-center gap-3 group shrink-0">
+          <div class="w-9 h-9 rounded border border-gold/60 bg-navy-900 flex items-center justify-center text-gold font-serif font-semibold text-sm tracking-widest group-hover:border-gold transition-colors">
+            <span id="brandMonogram">FA</span>
+          </div>
+          <div class="leading-tight">
+            <div id="brandName" class="text-white font-serif text-lg sm:text-xl font-semibold tracking-wide">Fawaz Al-Fawaz</div>
+            <div id="brandSub" class="text-[10px] uppercase tracking-[0.2em] text-gold-light/85">Riyadh · KSA</div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:flex items-center gap-7 text-xs font-medium uppercase tracking-[0.14em] text-slate-200">
+          <a href="#home" class="nav-link hover:text-gold-light py-1" data-i18n="nav.home">Home</a>
+          <a href="#biography" class="nav-link hover:text-gold-light py-1" data-i18n="nav.biography">Biography</a>
+          <a href="#governance" class="nav-link hover:text-gold-light py-1" data-i18n="nav.governance">Governance</a>
+          <a href="#sustainability" class="nav-link hover:text-gold-light py-1" data-i18n="nav.sustainability">Sustainability</a>
+          <a href="#insights" class="nav-link hover:text-gold-light py-1" data-i18n="nav.insights">Leadership &amp; Media</a>
+          <a href="#connect" class="nav-link hover:text-gold-light py-1" data-i18n="nav.connect">Executive Office</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2.5">
+          <button id="langToggleBtn" type="button" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded border border-gold/50 text-gold-light hover:bg-gold hover:text-navy-950 text-xs font-semibold tracking-wide transition-colors cursor-pointer">
+            <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+            <span id="langToggleLabel">العربية</span>
+          </button>
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2 rounded border border-white/15 text-slate-200 hover:border-gold/60 hover:text-gold-light transition-colors cursor-pointer">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-navy-950 border-t border-gold/20 px-4 py-4">
+      <nav class="flex flex-col space-y-2 text-sm font-medium text-slate-200">
+        <a href="#home" class="mobile-nav-link px-3 py-2 rounded hover:bg-white/5 hover:text-gold-light" data-i18n="nav.home">Home</a>
+        <a href="#biography" class="mobile-nav-link px-3 py-2 rounded hover:bg-white/5 hover:text-gold-light" data-i18n="nav.biography">Biography</a>
+        <a href="#governance" class="mobile-nav-link px-3 py-2 rounded hover:bg-white/5 hover:text-gold-light" data-i18n="nav.governance">Governance</a>
+        <a href="#sustainability" class="mobile-nav-link px-3 py-2 rounded hover:bg-white/5 hover:text-gold-light" data-i18n="nav.sustainability">Sustainability</a>
+        <a href="#insights" class="mobile-nav-link px-3 py-2 rounded hover:bg-white/5 hover:text-gold-light" data-i18n="nav.insights">Leadership &amp; Media</a>
+        <a href="#connect" class="mobile-nav-link px-3 py-2 rounded hover:bg-white/5 hover:text-gold-light" data-i18n="nav.connect">Executive Office</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. EXECUTIVE HERO -->
+    <section id="home" class="relative pt-24 lg:pt-28 pb-16 lg:pb-24 bg-navy-950 text-white overflow-hidden">
+      <!-- Architectural Background Image -->
+      <img src="assets/hero_riyadh_skyline.jpg" alt="Riyadh Financial District Architecture at Twilight" class="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-luminosity pointer-events-none select-none" />
+      <div class="absolute inset-0 bg-gradient-to-b from-navy-950/90 via-navy-900/82 to-navy-950 pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pt-6 lg:pt-10">
+          <!-- Left / Primary Identity Copy -->
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-gold/40 bg-navy-900/75 text-gold-light text-xs font-medium tracking-[0.16em] uppercase">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+              <span data-i18n="hero.eyebrow">Riyadh, Kingdom of Saudi Arabia · Corporate Governance &amp; Industrial Leadership</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-white leading-[1.1]" data-i18n="hero.name">
+              Fawaz bin Mohammed Al-Fawaz
+            </h1>
+
+            <p class="text-lg sm:text-xl text-gold-light font-light leading-relaxed max-w-2xl" data-i18n="hero.subtitle">
+              Industrial Statesman, Corporate Governance Leader &amp; Multi-Board Chairman
+            </p>
+
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl" data-i18n="hero.bio">
+              Fawaz bin Mohammed Al-Fawaz is a veteran Saudi industrial executive and board chairman with more than four decades of leadership spanning corporate finance, petrochemicals, logistics, energy, and corporate governance. Having helped build SABIC's corporate financial architecture over three decades and guided Tasnee as Global CFO and CEO, he currently chairs the boards of SAL Saudi Logistics Services, Saudi Chemical Company Holding, and Maadaniyah, while serving on the boards and audit committees of premier Saudi industrial and Vision 2030 institutions.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="#governance" class="inline-flex items-center gap-2 px-6 py-3 rounded bg-gold hover:bg-gold-light text-navy-950 font-semibold text-sm transition-colors">
+                <span data-i18n="hero.ctaGovernance">Explore Governance Portfolio</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 rtl:rotate-180"></i>
+              </a>
+              <button id="openPressBioHeroBtn" type="button" class="inline-flex items-center gap-2 px-6 py-3 rounded border border-gold/50 hover:border-gold hover:bg-white/5 text-white font-medium text-sm transition-colors cursor-pointer">
+                <i data-lucide="file-text" class="w-4 h-4 text-gold-light"></i>
+                <span data-i18n="hero.ctaBio">Executive Press Bio</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right / Dignified Official Portrait Placeholder Frame -->
+          <div class="lg:col-span-4 flex justify-center lg:justify-end">
+            <div class="w-full max-w-xs sm:max-w-sm rounded-xl border border-gold/40 monogram-frame p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+              <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-transparent via-gold to-transparent opacity-80"></div>
+              <div class="aspect-[4/5] rounded-lg border border-gold/25 bg-navy-950/65 flex flex-col items-center justify-between p-6 text-center">
+                <div class="text-[10px] uppercase tracking-[0.24em] text-gold-light/80" data-i18n="hero.portraitTop">Official Executive Archive</div>
+                <div class="my-auto flex flex-col items-center">
+                  <div class="w-24 h-24 rounded-full border border-gold/60 bg-navy-900/90 flex items-center justify-center shadow-inner mb-5">
+                    <span id="portraitMonogram" class="font-serif text-3xl text-gold tracking-widest font-semibold">F·M·A</span>
+                  </div>
+                  <div class="font-serif text-xl text-white font-medium" data-i18n="hero.portraitName">Fawaz M. Al-Fawaz</div>
+                  <div class="text-xs text-slate-400 mt-1" data-i18n="hero.portraitMeta">B.Sc. King Saud University (1983)</div>
+                </div>
+                <div class="w-full pt-4 border-t border-gold/20">
+                  <div class="text-[11px] text-gold-light/90 font-medium" data-i18n="hero.portraitCaption">Official Portrait Slot</div>
+                  <div class="text-[10px] text-slate-400 mt-0.5" data-i18n="hero.portraitNote">Reserved for Office-Approved Photography</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-KPI Impact Strip -->
+        <div class="mt-14 pt-10 border-t border-gold/20 grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+          <div class="space-y-1">
+            <div class="font-serif text-3xl sm:text-4xl font-semibold text-gold-light">43+</div>
+            <div class="text-xs sm:text-sm font-medium text-white" data-i18n="kpi.yearsTitle">Years of Executive Leadership</div>
+            <div class="text-xs text-slate-400" data-i18n="kpi.yearsSub">SABIC, Tasnee &amp; National Boards (1983–Present)</div>
+          </div>
+          <div class="space-y-1">
+            <div class="font-serif text-3xl sm:text-4xl font-semibold text-gold-light">3</div>
+            <div class="text-xs sm:text-sm font-medium text-white" data-i18n="kpi.chairsTitle">Tadawul-Listed Chairmanships</div>
+            <div class="text-xs text-slate-400" data-i18n="kpi.chairsSub">SAL (4263), SCCH (2230) &amp; Maadaniyah (2220)</div>
+          </div>
+          <div class="space-y-1">
+            <div class="font-serif text-3xl sm:text-4xl font-semibold text-gold-light">2× #7</div>
+            <div class="text-xs sm:text-sm font-medium text-white" data-i18n="kpi.forbesTitle">Forbes ME Sustainability Leaders</div>
+            <div class="text-xs text-slate-400" data-i18n="kpi.forbesSub">Consecutive Top-10 Ranking (2024 &amp; 2025)</div>
+          </div>
+          <div class="space-y-1">
+            <div class="font-serif text-3xl sm:text-4xl font-semibold text-gold-light">SAR 182.4B</div>
+            <div class="text-xs sm:text-sm font-medium text-white" data-i18n="kpi.ipoTitle">SAL IPO Institutional Orders</div>
+            <div class="text-xs text-slate-400" data-i18n="kpi.ipoSub">72× Oversubscribed Tadawul Listing (Nov 2023)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Active Listed Chairmanships Showcase + 2026 Milestones Strip -->
+    <section class="bg-ivory py-16 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark mb-2" data-i18n="chairs.eyebrow">Listed Boardroom Stewardship</div>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy-900" data-i18n="chairs.title">Active Saudi Exchange Chairmanships</h2>
+          </div>
+          <a href="#governance" class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-900 hover:text-gold-dark transition-colors">
+            <span data-i18n="chairs.viewAll">View Full 8-Role Governance Portfolio</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 rtl:rotate-180"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- SAL Card -->
+          <div class="card-elevated bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-2.5 py-1 rounded bg-navy-900 text-gold-light text-[11px] font-semibold tracking-wider">TADAWUL: 4263</span>
+                <span class="text-xs font-medium text-teal-esg" data-i18n="chairs.independent">Independent Chairman</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-navy-900 mb-2" data-i18n="chairs.salName">SAL Saudi Logistics Services</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="chairs.salDesc">
+                National air-cargo ground handling and logistics champion. Guided from brand launch through the landmark 2023 IPO to SAR 1.708B FY 2025 revenue and SAR 12.83B market capitalization.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+              <span data-i18n="chairs.salTerm">2021–Present · Reappointed Apr 2026</span>
+              <button type="button" data-case-jump="sal" class="case-jump-btn font-semibold text-navy-900 hover:text-gold-dark cursor-pointer" data-i18n="chairs.caseStudy">Case Study →</button>
+            </div>
+          </div>
+
+          <!-- SCCH Card -->
+          <div class="card-elevated bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-2.5 py-1 rounded bg-navy-900 text-gold-light text-[11px] font-semibold tracking-wider">TADAWUL: 2230</span>
+                <span class="text-xs font-medium text-teal-esg" data-i18n="chairs.independent">Independent Chairman</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-navy-900 mb-2" data-i18n="chairs.scchName">Saudi Chemical Company Holding</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="chairs.scchDesc">
+                Pharmaceuticals (AJA Pharma), healthcare supplies, and civil/military explosives leader. Delivered SAR 6.88B FY 2025 revenue (+7.9%), SAR 335.3M net income (+15%), and 100% dividend growth.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+              <span data-i18n="chairs.scchTerm">Jan 2025 – Dec 2027 (3-Year Term)</span>
+              <button type="button" data-case-jump="scch" class="case-jump-btn font-semibold text-navy-900 hover:text-gold-dark cursor-pointer" data-i18n="chairs.caseStudy">Case Study →</button>
+            </div>
+          </div>
+
+          <!-- Maadaniyah Card -->
+          <div class="card-elevated bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-2.5 py-1 rounded bg-navy-900 text-gold-light text-[11px] font-semibold tracking-wider">TADAWUL: 2220</span>
+                <span class="text-xs font-medium text-gold-dark" data-i18n="chairs.nonExec">Non-Executive Chairman</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-navy-900 mb-2" data-i18n="chairs.maadName">Maadaniyah (National Metal Mfg.)</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="chairs.maadDesc">
+                Saudi industrial metal manufacturing and casting enterprise. Appointed Chairman in June 2026 to extend industrial governance stewardship across the Kingdom's manufacturing base.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+              <span data-i18n="chairs.maadTerm">Jun 2026 – May 2030 (4-Year Term)</span>
+              <button type="button" data-case-jump="maadaniyah" class="case-jump-btn font-semibold text-navy-900 hover:text-gold-dark cursor-pointer" data-i18n="chairs.caseStudy">Case Study →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2026 Milestones Strip -->
+        <div class="mt-10 bg-navy-900 rounded-xl p-6 text-white border border-gold/25">
+          <div class="flex flex-col lg:flex-row lg:items-center gap-6">
+            <div class="lg:w-48 shrink-0">
+              <div class="text-[11px] uppercase tracking-[0.2em] text-gold-light font-semibold" data-i18n="m2026.eyebrow">Recent Record</div>
+              <div class="font-serif text-2xl font-semibold text-white" data-i18n="m2026.title">2026 Milestones</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 flex-1 text-xs">
+              <div class="border-s-2 border-gold ps-3">
+                <div class="text-gold-light font-semibold" data-i18n="m2026.m1Date">April 2026</div>
+                <div class="text-slate-200 mt-0.5" data-i18n="m2026.m1Text">Reappointed Chairman of SAL Saudi Logistics Services for a new board term.</div>
+              </div>
+              <div class="border-s-2 border-gold ps-3">
+                <div class="text-gold-light font-semibold" data-i18n="m2026.m2Date">June 2026</div>
+                <div class="text-slate-200 mt-0.5" data-i18n="m2026.m2Text">Appointed Chairman of Maadaniyah for a four-year term through May 2030.</div>
+              </div>
+              <div class="border-s-2 border-gold ps-3">
+                <div class="text-gold-light font-semibold" data-i18n="m2026.m3Date">September 2026</div>
+                <div class="text-slate-200 mt-0.5" data-i18n="m2026.m3Text">Completed SAR 684M ($182.4M) Al Rowad divestment to Tahweel Holding.</div>
+              </div>
+              <div class="border-s-2 border-gold ps-3">
+                <div class="text-gold-light font-semibold" data-i18n="m2026.m4Date">September 30, 2026</div>
+                <div class="text-slate-200 mt-0.5" data-i18n="m2026.m4Text">Concluded tenure as Tasnee CEO with formal Board tribute; continues as Board Member.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BIOGRAPHY & EXECUTIVE JOURNEY -->
+    <section id="biography" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <!-- Narrative Biography -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark mb-2" data-i18n="bio.eyebrow">Executive Biography</div>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy-900 leading-tight" data-i18n="bio.title">
+                From Al-Yamamah to the Boardrooms of the Kingdom
+              </h2>
+            </div>
+
+            <div id="bioParagraphs" class="space-y-4 text-slate-700 text-[15px] leading-relaxed">
+              <!-- Populated by JS in EN or AR -->
+            </div>
+
+            <!-- Academic & Executive Education -->
+            <div class="mt-8 p-6 rounded-xl bg-ivory border border-slate-200">
+              <div class="flex items-center gap-2.5 mb-3">
+                <i data-lucide="graduation-cap" class="w-5 h-5 text-gold-dark"></i>
+                <h3 class="font-serif text-xl font-semibold text-navy-900" data-i18n="bio.eduTitle">Academic Foundation &amp; Executive Education</h3>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                <div class="bg-white p-4 rounded-lg border border-slate-200/80">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-gold-dark" data-i18n="bio.ksuYear">Class of 1983</div>
+                  <div class="font-semibold text-navy-900 mt-1" data-i18n="bio.ksuDeg">B.Sc. in Accounting &amp; Finance</div>
+                  <div class="text-slate-600 text-xs mt-1" data-i18n="bio.ksuInst">King Saud University, Riyadh</div>
+                </div>
+                <div class="bg-white p-4 rounded-lg border border-slate-200/80">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-gold-dark" data-i18n="bio.execLabel">International Centers</div>
+                  <div class="font-semibold text-navy-900 mt-1" data-i18n="bio.execTitle">Advanced Executive Programs</div>
+                  <div class="text-slate-600 text-xs mt-1" data-i18n="bio.execTopics">Corporate Financial Strategy, Advanced Management, International Treasury, Risk &amp; Governance</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Exit 8 Story Spotlight & Quick Facts -->
+          <div class="lg:col-span-5 space-y-6">
+            <!-- Signature Story Card: Exit 8 Sukuk -->
+            <div class="rounded-xl bg-navy-900 text-white p-7 border border-gold/35 shadow-xl relative overflow-hidden">
+              <div class="absolute top-0 end-0 w-32 h-32 bg-gold/10 rounded-bl-full pointer-events-none"></div>
+              <div class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-light mb-3">
+                <i data-lucide="landmark" class="w-4 h-4"></i>
+                <span data-i18n="sukuk.eyebrow">Pioneering Financial Architecture</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-white mb-3" data-i18n="sukuk.title">
+                The Exit 8 Breakthrough: Building Saudi Arabia's Corporate Sukuk Market
+              </h3>
+              <p class="text-sm text-slate-300 leading-relaxed mb-4" data-i18n="sukuk.p1">
+                While championing the Islamization of SABIC's corporate finance operations, Mr. Al-Fawaz proposed a SAR 1 billion sukuk backed by SABIC's iconic Exit 8 headquarters in Riyadh. When Sharia scholar Sheikh Ibn Manea asked whether SABIC would truly sell the building if a merchant offered to buy it—and Mr. Al-Fawaz candidly answered no—the committee rejected the structure.
+              </p>
+              <p class="text-sm text-slate-300 leading-relaxed" data-i18n="sukuk.p2">
+                Unwilling to compromise on authenticity or Islamic finance, he and his team spent six months engineering an alternative Special Purpose Vehicle (SPV) backed by marketing commission fees from SABIC Marketing Company—establishing a pioneering corporate sukuk blueprint later adopted by major Saudi issuers including Saudi Electricity Company.
+              </p>
+            </div>
+
+            <!-- Executive Identity Snapshot -->
+            <div class="rounded-xl bg-ivory border border-slate-200 p-6">
+              <h4 class="font-serif text-xl font-semibold text-navy-900 mb-4" data-i18n="snap.title">Identity Snapshot</h4>
+              <dl class="divide-y divide-slate-200/80 text-sm">
+                <div class="py-2.5 flex justify-between gap-4">
+                  <dt class="text-slate-500" data-i18n="snap.fullNameLabel">Full Legal Name</dt>
+                  <dd class="font-medium text-navy-900 text-end" data-i18n="snap.fullNameVal">Fawaz bin Mohammed bin Fawaz Al-Fawaz</dd>
+                </div>
+                <div class="py-2.5 flex justify-between gap-4">
+                  <dt class="text-slate-500" data-i18n="snap.rootsLabel">Roots / Hometown</dt>
+                  <dd class="font-medium text-navy-900 text-end" data-i18n="snap.rootsVal">Al-Yamamah, near Al-Kharj</dd>
+                </div>
+                <div class="py-2.5 flex justify-between gap-4">
+                  <dt class="text-slate-500" data-i18n="snap.baseLabel">Base</dt>
+                  <dd class="font-medium text-navy-900 text-end" data-i18n="snap.baseVal">Riyadh, Kingdom of Saudi Arabia</dd>
+                </div>
+                <div class="py-2.5 flex justify-between gap-4">
+                  <dt class="text-slate-500" data-i18n="snap.spanLabel">Career Span</dt>
+                  <dd class="font-medium text-navy-900 text-end" data-i18n="snap.spanVal">43+ Years (1983–Present)</dd>
+                </div>
+                <div class="py-2.5 flex justify-between gap-4">
+                  <dt class="text-slate-500" data-i18n="snap.legacyLabel">Executive Legacy</dt>
+                  <dd class="font-medium text-navy-900 text-end" data-i18n="snap.legacyVal">Former CEO &amp; CFO (Tasnee); VP Finance (SABIC)</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 4-Era Career Timeline -->
+        <div class="mt-20">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark mb-2" data-i18n="timeline.eyebrow">Four Decades of Impact</div>
+            <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-navy-900" data-i18n="timeline.title">Interactive Executive Timeline</h3>
+          </div>
+
+          <!-- Era Selector Tabs -->
+          <div id="eraTabs" class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-8">
+            <button type="button" data-era="sabic" class="era-tab text-start p-4 rounded-xl border transition-all cursor-pointer">
+              <div class="text-xs font-semibold tracking-wider uppercase text-gold-dark">1983 – 2015</div>
+              <div class="font-serif text-lg font-semibold mt-1" data-i18n="timeline.tab1">The SABIC Era</div>
+            </button>
+            <button type="button" data-era="tasnee-cfo" class="era-tab text-start p-4 rounded-xl border transition-all cursor-pointer">
+              <div class="text-xs font-semibold tracking-wider uppercase text-gold-dark">2015 – 2024</div>
+              <div class="font-serif text-lg font-semibold mt-1" data-i18n="timeline.tab2">Tasnee Global CFO</div>
+            </button>
+            <button type="button" data-era="tasnee-ceo" class="era-tab text-start p-4 rounded-xl border transition-all cursor-pointer">
+              <div class="text-xs font-semibold tracking-wider uppercase text-gold-dark">2024 – 2026</div>
+              <div class="font-serif text-lg font-semibold mt-1" data-i18n="timeline.tab3">Tasnee CEO</div>
+            </button>
+            <button type="button" data-era="statesman" class="era-tab text-start p-4 rounded-xl border transition-all cursor-pointer">
+              <div class="text-xs font-semibold tracking-wider uppercase text-gold-dark">2026 – Present</div>
+              <div class="font-serif text-lg font-semibold mt-1" data-i18n="timeline.tab4">Boardroom Statesman</div>
+            </button>
+          </div>
+
+          <!-- Era Detail Panel -->
+          <div id="eraDetailPanel" class="rounded-2xl bg-ivory border border-slate-200 p-6 sm:p-8 lg:p-10">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CORPORATE GOVERNANCE & BOARDROOM PORTFOLIO -->
+    <section id="governance" class="py-20 bg-ivory border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark mb-2" data-i18n="gov.eyebrow">Institutional Trust</div>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy-900" data-i18n="gov.title">Corporate Governance &amp; Boardroom Portfolio</h2>
+            <p class="text-sm sm:text-base text-slate-600 mt-3" data-i18n="gov.subtitle">
+              Simultaneously chairing three Tadawul-listed enterprises while providing board and audit committee stewardship across national energy, utilities, and Vision 2030 flagship institutions.
+            </p>
+          </div>
+
+          <!-- Filter Pills -->
+          <div id="govFilters" class="flex flex-wrap gap-2">
+            <button type="button" data-gov-filter="all" class="gov-filter-btn px-4 py-2 rounded-full text-xs font-semibold border transition-colors cursor-pointer" data-i18n="gov.fAll">All Active (8)</button>
+            <button type="button" data-gov-filter="chairmanship" class="gov-filter-btn px-4 py-2 rounded-full text-xs font-semibold border transition-colors cursor-pointer" data-i18n="gov.fChair">Listed Chairmanships (3)</button>
+            <button type="button" data-gov-filter="board" class="gov-filter-btn px-4 py-2 rounded-full text-xs font-semibold border transition-colors cursor-pointer" data-i18n="gov.fBoard">Industrial &amp; Energy Boards (2)</button>
+            <button type="button" data-gov-filter="audit" class="gov-filter-btn px-4 py-2 rounded-full text-xs font-semibold border transition-colors cursor-pointer" data-i18n="gov.fAudit">National &amp; Vision 2030 Audit (3)</button>
+          </div>
+        </div>
+
+        <!-- Active Governance Directory Grid -->
+        <div id="govCardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Flagship Chairmanship Case Studies & Financial Dashboard -->
+        <div class="mt-16 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 lg:p-10 shadow-sm">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-200">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark mb-1" data-i18n="case.eyebrow">Quantified Value Creation</div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900" data-i18n="case.title">Flagship Chairmanship Case Studies</h3>
+            </div>
+            <div class="flex flex-wrap gap-2" id="caseTabs">
+              <button type="button" data-case="sal" class="case-tab px-4 py-2 rounded-lg text-xs font-semibold border transition-colors cursor-pointer">SAL (4263)</button>
+              <button type="button" data-case="scch" class="case-tab px-4 py-2 rounded-lg text-xs font-semibold border transition-colors cursor-pointer">SCCH (2230)</button>
+              <button type="button" data-case="maadaniyah" class="case-tab px-4 py-2 rounded-lg text-xs font-semibold border transition-colors cursor-pointer">Maadaniyah (2220)</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-8 items-center">
+            <div id="caseStudyContent" class="lg:col-span-7 space-y-5">
+              <!-- Populated by JS -->
+            </div>
+            <div class="lg:col-span-5 bg-ivory rounded-xl border border-slate-200 p-5">
+              <div class="flex items-center justify-between mb-3">
+                <span id="chartTitle" class="text-xs font-semibold uppercase tracking-wider text-navy-900">SAL Financial Growth (SAR Millions)</span>
+                <span id="chartBadge" class="text-[11px] font-medium px-2 py-0.5 rounded bg-teal-light text-teal-esg">Audited FY24–FY25</span>
+              </div>
+              <div class="relative h-72 w-full">
+                <canvas id="governanceChart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collapsible Past Boards & Regulatory Legacy -->
+        <div class="mt-10 bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button id="toggleArchiveBtn" type="button" class="w-full px-6 sm:px-8 py-5 flex items-center justify-between text-start hover:bg-ivory/70 transition-colors cursor-pointer">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark" data-i18n="archive.eyebrow">Regulatory &amp; Corporate Heritage</div>
+              <h3 class="font-serif text-2xl font-semibold text-navy-900 mt-0.5" data-i18n="archive.title">Distinguished Past Boards, Regulatory &amp; Affiliate Legacy (10 Institutions)</h3>
+            </div>
+            <span id="archiveIconWrap" class="w-9 h-9 rounded-full border border-slate-300 flex items-center justify-center text-navy-900 shrink-0 transition-transform">
+              <i data-lucide="chevron-down" class="w-5 h-5"></i>
+            </span>
+          </button>
+
+          <div id="archiveContent" class="hidden border-t border-slate-200 px-6 sm:px-8 py-6">
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-start border-collapse">
+                <thead>
+                  <tr class="border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
+                    <th class="py-3 pe-4 text-start font-semibold" data-i18n="archive.colInst">Institution</th>
+                    <th class="py-3 px-4 text-start font-semibold" data-i18n="archive.colRole">Role</th>
+                    <th class="py-3 px-4 text-start font-semibold" data-i18n="archive.colPeriod">Period</th>
+                    <th class="py-3 ps-4 text-start font-semibold" data-i18n="archive.colScope">Contribution &amp; Scope</th>
+                  </tr>
+                </thead>
+                <tbody id="archiveTableBody" class="divide-y divide-slate-100">
+                  <!-- Populated by JS -->
+                </tbody>
+              </table>
+            </div>
+            <div class="mt-5 p-4 rounded-lg bg-ivory border border-slate-200 text-xs text-slate-600 leading-relaxed" data-i18n="archive.jvNote">
+              <strong>Tasnee Executive &amp; Affiliate Governance Tenure (2015–2026):</strong> During his executive tenure at Tasnee, Mr. Al-Fawaz chaired Saudi Acrylic Acid Company (SAAC, from 2020), served on the boards and chaired audit committees of Tasnee &amp; Sahara Olefins Company (TSOC, from 2015) and Saudi Polyolefins Company (SPC), and served on the boards of Cristal and Advanced Metal Industries Cluster Co. (AMIC).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SUSTAINABILITY, INNOVATION & HONORS -->
+    <section id="sustainability" class="py-20 bg-navy-950 text-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header & Architectural Solar Banner -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-14">
+          <div class="lg:col-span-6 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-esg/25 border border-teal-esg/60 text-teal-200 text-xs font-semibold uppercase tracking-[0.16em]">
+              <i data-lucide="leaf" class="w-3.5 h-3.5"></i>
+              <span data-i18n="esg.eyebrow">ESG &amp; Industrial Decarbonization</span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-white leading-tight" data-i18n="esg.title">
+              Measurable Sustainability &amp; Circular Manufacturing
+            </h2>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed" data-i18n="esg.subtitle">
+              Under Mr. Al-Fawaz's CEO leadership at Tasnee, ESG evolved into verified industrial decarbonization, closed-loop circular manufacturing, and Fourth Industrial Revolution adoption—earning consecutive #7 rankings on Forbes Middle East's Sustainability Leaders list in 2024 and 2025.
+            </p>
+            <div class="inline-flex items-center gap-4 p-4 rounded-xl bg-navy-900 border border-gold/40">
+              <div class="w-12 h-12 rounded-lg bg-gold/15 border border-gold/50 flex items-center justify-center font-serif text-2xl font-bold text-gold-light shrink-0">#7</div>
+              <div>
+                <div class="text-sm font-semibold text-white" data-i18n="esg.forbesTitle">Forbes Middle East Sustainability Leaders</div>
+                <div class="text-xs text-gold-light mt-0.5" data-i18n="esg.forbesYears">Ranked #7 Consecutively in 2024 &amp; 2025</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl overflow-hidden border border-gold/30 shadow-2xl relative">
+              <img src="assets/esg_solar_architecture.jpg" alt="Solar Photovoltaic and Clean Industrial Architecture in Saudi Arabia" class="w-full h-72 sm:h-80 object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-transparent flex items-end p-6">
+                <div class="text-xs text-slate-200">
+                  <span class="text-gold-light font-semibold uppercase tracking-wider block mb-0.5" data-i18n="esg.imgLabel">Enterprise ESG Strategy (2024)</span>
+                  <span data-i18n="esg.imgCaption">Five Pillars: Environmental Stewardship · Health &amp; Safety · Human Capital · Community Impact · Responsible Business</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Verified ESG Scorecard -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
+          <div class="p-6 rounded-xl bg-navy-900 border border-white/10">
+            <div class="text-xs uppercase tracking-wider text-teal-300 font-semibold" data-i18n="esg.m1Label">GHG Intensity Cut</div>
+            <div class="font-serif text-4xl font-semibold text-white mt-2">-8.38%</div>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed" data-i18n="esg.m1Desc">Overall GHG intensity reduction in 2024 vs. 2023, building on a 4% GHG &amp; 3% energy intensity cut in 2023.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-navy-900 border border-white/10">
+            <div class="text-xs uppercase tracking-wider text-teal-300 font-semibold" data-i18n="esg.m2Label">Fuel-Gas Conversion</div>
+            <div class="font-serif text-4xl font-semibold text-white mt-2">63,400</div>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed" data-i18n="esg.m2Desc">Metric tons of CO₂e eliminated annually by replacing liquid fuel firings with cleaner fuel gas.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-navy-900 border border-white/10">
+            <div class="text-xs uppercase tracking-wider text-teal-300 font-semibold" data-i18n="esg.m3Label">Solar PV Initiative</div>
+            <div class="font-serif text-4xl font-semibold text-white mt-2">4,747</div>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed" data-i18n="esg.m3Desc">Metric tons CO₂e targeted reduction, including the June 2024 Olayan Energy solar agreement.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-navy-900 border border-white/10">
+            <div class="text-xs uppercase tracking-wider text-teal-300 font-semibold" data-i18n="esg.m4Label">Waste &amp; Circularity</div>
+            <div class="font-serif text-4xl font-semibold text-white mt-2">57%</div>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed" data-i18n="esg.m4Desc">Total generated waste recycled (-18% disposal, +24% recycled; plastic waste cut from 4.3% to 1.1%).</p>
+          </div>
+        </div>
+
+        <!-- Circular Economy & 4IR Dual Spotlights -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16">
+          <div class="p-7 rounded-2xl bg-navy-900/90 border border-teal-esg/40">
+            <div class="flex items-center gap-2.5 text-teal-300 text-xs font-semibold uppercase tracking-[0.18em] mb-3">
+              <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+              <span data-i18n="esg.circEyebrow">Closed-Loop Circular Economy</span>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-white mb-3" data-i18n="esg.circTitle">Battery-to-Pallet Industrial Recycling</h3>
+            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="esg.circDesc">
+              Tasnee's closed-loop battery recycling program produces 1.5 million car batteries annually while recovering lead and polypropylene from used batteries—manufacturing over 1 million durable plastic pallets that directly replace traditional wooden pallets and reduce industrial waste.
+            </p>
+          </div>
+          <div class="p-7 rounded-2xl bg-navy-900/90 border border-gold/35">
+            <div class="flex items-center gap-2.5 text-gold-light text-xs font-semibold uppercase tracking-[0.18em] mb-3">
+              <i data-lucide="cpu" class="w-4 h-4"></i>
+              <span data-i18n="esg.irEyebrow">Fourth Industrial Revolution</span>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-white mb-3" data-i18n="esg.irTitle">AI, Drones &amp; Industrial 3D Printing</h3>
+            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="esg.irDesc">
+              Championed enterprise-wide 4IR adoption across manufacturing and supply chains—deploying drones, advanced analytics, artificial intelligence, and industrial additive manufacturing, culminating in Tasnee's first manufactured 3D-printed industrial application in May 2025.
+            </p>
+          </div>
+        </div>
+
+        <!-- Institutional Honors & Awards Grid -->
+        <div>
+          <div class="flex items-center justify-between mb-6">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-light" data-i18n="awards.eyebrow">Verified Distinction</div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white mt-1" data-i18n="awards.title">Honors, Rankings &amp; Institutional Awards</h3>
+            </div>
+          </div>
+          <div id="awardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LEADERSHIP PHILOSOPHY, QUOTES & MEDIA HUB -->
+    <section id="insights" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Five Core Leadership Principles -->
+        <div class="max-w-2xl mb-12">
+          <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark mb-2" data-i18n="phil.eyebrow">Governance Doctrine</div>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy-900" data-i18n="phil.title">Five Core Leadership Principles</h2>
+        </div>
+
+        <div id="principlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5 mb-20">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Verbatim Quotes Carousel -->
+        <div class="rounded-2xl bg-navy-900 text-white p-8 sm:p-12 border border-gold/30 shadow-xl mb-20 relative">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+            <div class="flex items-center gap-2.5 text-gold-light text-xs font-semibold uppercase tracking-[0.2em]">
+              <i data-lucide="quote" class="w-4 h-4"></i>
+              <span data-i18n="quotes.eyebrow">In His Own Words · Verified Archive</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="prevQuoteBtn" type="button" aria-label="Previous Quote" class="w-9 h-9 rounded-full border border-gold/40 hover:bg-gold hover:text-navy-950 flex items-center justify-center transition-colors cursor-pointer">
+                <i data-lucide="chevron-left" class="w-4 h-4 rtl:rotate-180"></i>
+              </button>
+              <span id="quoteCounter" class="text-xs text-slate-300 font-mono px-2">1 / 9</span>
+              <button id="nextQuoteBtn" type="button" aria-label="Next Quote" class="w-9 h-9 rounded-full border border-gold/40 hover:bg-gold hover:text-navy-950 flex items-center justify-center transition-colors cursor-pointer">
+                <i data-lucide="chevron-right" class="w-4 h-4 rtl:rotate-180"></i>
+              </button>
+            </div>
+          </div>
+
+          <div id="quoteDisplay" class="min-h-[160px] flex flex-col justify-center">
+            <!-- Populated by JS -->
+          </div>
+
+          <div id="quoteDots" class="flex flex-wrap items-center gap-2 mt-8 pt-6 border-t border-white/10">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Featured Podcast + Curated Media Archive -->
+        <div class="mb-20">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark mb-2" data-i18n="media.eyebrow">Public Discourse &amp; Press</div>
+              <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-navy-900" data-i18n="media.title">Curated Media, Podcasts &amp; Speaking</h3>
+            </div>
+            <div id="mediaFilters" class="flex flex-wrap gap-2">
+              <button type="button" data-media-filter="all" class="media-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors cursor-pointer" data-i18n="media.fAll">All (8)</button>
+              <button type="button" data-media-filter="forum" class="media-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors cursor-pointer" data-i18n="media.fForum">Forums</button>
+              <button type="button" data-media-filter="interview" class="media-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors cursor-pointer" data-i18n="media.fInterview">Interviews &amp; Profiles</button>
+              <button type="button" data-media-filter="broadcast" class="media-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors cursor-pointer" data-i18n="media.fBroadcast">Podcast &amp; Broadcast</button>
+              <button type="button" data-media-filter="report" class="media-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors cursor-pointer" data-i18n="media.fReport">Annual Reports</button>
+            </div>
+          </div>
+
+          <!-- Featured Podcast Al-Ghurfa Spotlight -->
+          <div class="mb-8 rounded-2xl bg-ivory border border-gold/40 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="space-y-2.5 max-w-3xl">
+              <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-dark">
+                <i data-lucide="mic" class="w-4 h-4"></i>
+                <span data-i18n="podcast.badge">Featured Long-Form Conversation · 43 Minutes</span>
+              </div>
+              <h4 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900" data-i18n="podcast.title">Podcast Al-Ghurfa (بودكاست الغرفة — Riyadh Chamber)</h4>
+              <p class="text-sm text-slate-600 leading-relaxed" data-i18n="podcast.desc">
+                A candid 43-minute biographical conversation covering his Al-Yamamah upbringing, declining SAMA in 1983 to join SABIC, engineering the Exit 8 Islamic sukuk SPV, steering Tasnee's financial turnaround, corporate governance discipline, and preparing Saudi youth for industrial automation.
+              </p>
+            </div>
+            <div class="shrink-0">
+              <a href="https://www.youtube.com/watch?v=hIwtASgmU54" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-lg bg-navy-900 hover:bg-navy-800 text-gold-light font-semibold text-sm transition-colors">
+                <i data-lucide="play-circle" class="w-4 h-4"></i>
+                <span data-i18n="podcast.cta">Watch on YouTube</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Media Cards Grid -->
+          <div id="mediaGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Verified Third-Party Endorsements -->
+        <div class="pt-12 border-t border-slate-200">
+          <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark mb-2" data-i18n="endorse.eyebrow">Institutional Recognition</div>
+          <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900 mb-8" data-i18n="endorse.title">Verified Board, Partner &amp; Industry Tributes</h3>
+          <div id="endorsementsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EXECUTIVE OFFICE & CONNECT -->
+    <section id="connect" class="py-20 bg-ivory border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- Left Info -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark mb-2" data-i18n="office.eyebrow">Formal Correspondence</div>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy-900" data-i18n="office.title">Executive Office &amp; Inquiries</h2>
+              <p class="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed" data-i18n="office.subtitle">
+                All board, governance advisory, keynote speaking, and tier-one press inquiries are routed formally through the Office of Fawaz bin Mohammed Al-Fawaz in Riyadh.
+              </p>
+            </div>
+
+            <div class="space-y-4 pt-2">
+              <div class="flex items-start gap-3.5 p-4 rounded-xl bg-white border border-slate-200">
+                <i data-lucide="map-pin" class="w-5 h-5 text-gold-dark shrink-0 mt-0.5"></i>
+                <div>
+                  <div class="text-xs font-semibold uppercase tracking-wider text-slate-500" data-i18n="office.locLabel">Office Location</div>
+                  <div class="text-sm font-semibold text-navy-900 mt-0.5" data-i18n="office.locVal">Riyadh, Kingdom of Saudi Arabia</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 p-4 rounded-xl bg-white border border-slate-200">
+                <i data-lucide="file-text" class="w-5 h-5 text-gold-dark shrink-0 mt-0.5"></i>
+                <div class="flex-1">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-slate-500" data-i18n="office.pressLabel">Media &amp; Event Kit</div>
+                  <div class="text-sm font-semibold text-navy-900 mt-0.5" data-i18n="office.pressVal">1-Page Verified Executive Press Biography</div>
+                  <button id="openPressBioContactBtn" type="button" class="mt-2.5 inline-flex items-center gap-1.5 text-xs font-semibold text-teal-esg hover:text-navy-900 transition-colors cursor-pointer">
+                    <span data-i18n="office.pressBtn">Open Printable Press Bio →</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+              <form id="officeInquiryForm" class="space-y-5" novalidate>
+                <div>
+                  <label for="inquiryCategory" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-2" data-i18n="form.catLabel">Inquiry Category</label>
+                  <select id="inquiryCategory" class="w-full rounded-lg border border-slate-300 bg-ivory px-4 py-2.5 text-sm text-navy-900 focus:outline-none focus:border-gold">
+                    <option value="Board & Governance Advisory" data-i18n="form.cat1">Board &amp; Governance Advisory</option>
+                    <option value="Keynote & Forum Invitations" data-i18n="form.cat2">Keynote &amp; Forum Invitations</option>
+                    <option value="Media & Press Requests" data-i18n="form.cat3">Media &amp; Press Requests</option>
+                  </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="senderName" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-2" data-i18n="form.nameLabel">Full Name *</label>
+                    <input id="senderName" type="text" required class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm text-navy-900 focus:outline-none focus:border-gold" placeholder="e.g., Abdullah Al-Mansour" />
+                  </div>
+                  <div>
+                    <label for="senderOrg" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-2" data-i18n="form.orgLabel">Institution / Organization *</label>
+                    <input id="senderOrg" type="text" required class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm text-navy-900 focus:outline-none focus:border-gold" placeholder="e.g., Capital Markets Forum" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="senderEmail" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-2" data-i18n="form.emailLabel">Official Email Address *</label>
+                  <input id="senderEmail" type="email" required class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm text-navy-900 focus:outline-none focus:border-gold" placeholder="name@institution.sa" />
+                </div>
+
+                <div>
+                  <label for="senderMessage" class="block text-xs font-semibold uppercase tracking-wider text-navy-900 mb-2" data-i18n="form.msgLabel">Message &amp; Details *</label>
+                  <textarea id="senderMessage" rows="4" required class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm text-navy-900 focus:outline-none focus:border-gold" placeholder="Please include relevant dates, institution background, and scope of inquiry."></textarea>
+                </div>
+
+                <div id="formErrorBanner" class="hidden p-3.5 rounded-lg bg-red-50 border border-red-200 text-xs text-red-700 font-medium"></div>
+                <div id="formSuccessBanner" class="hidden p-4 rounded-lg bg-teal-light border border-teal-esg/40 text-sm text-navy-900"></div>
+
+                <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-lg bg-navy-900 hover:bg-navy-800 text-gold-light font-semibold text-sm transition-colors cursor-pointer">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span data-i18n="form.submit">Submit Formal Inquiry</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sovereign Footer -->
+  <footer class="bg-navy-950 text-slate-400 py-12 border-t border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="font-serif text-xl text-white font-semibold" data-i18n="footer.name">Fawaz bin Mohammed bin Fawaz Al-Fawaz</div>
+        <div class="text-xs text-slate-400 mt-1" data-i18n="footer.sub">Industrial Statesman · Corporate Governance Leader · Riyadh, Kingdom of Saudi Arabia</div>
+      </div>
+      <div class="text-xs text-slate-500 max-w-md md:text-end" data-i18n="footer.note">
+        Biographical and corporate governance record verified as of December 2026 against Saudi Exchange (Tadawul) disclosures and corporate annual reports.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Printable 1-Page Executive Press Bio Modal -->
+  <div id="pressBioModal" class="hidden fixed inset-0 z-50 bg-navy-950/80 backdrop-blur-sm p-4 sm:p-6 flex items-center justify-center">
+    <div class="print-sheet bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-gold/30 p-6 sm:p-10 relative">
+      <div class="no-print flex items-center justify-between pb-4 mb-6 border-b border-slate-200">
+        <div class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark" data-i18n="modal.eyebrow">Official Media Kit</div>
+        <div class="flex items-center gap-2">
+          <button id="copyBioBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-slate-300 hover:border-gold text-xs font-semibold text-navy-900 transition-colors cursor-pointer">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span id="copyBioLabel" data-i18n="modal.copy">Copy Bio</span>
+          </button>
+          <button id="printBioBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-navy-900 text-gold-light text-xs font-semibold hover:bg-navy-800 transition-colors cursor-pointer">
+            <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+            <span data-i18n="modal.print">Print / Save PDF</span>
+          </button>
+          <button id="closePressBioBtn" type="button" aria-label="Close" class="p-1.5 rounded-lg text-slate-500 hover:text-navy-900 hover:bg-slate-100 cursor-pointer">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="pressBioBody" class="space-y-5 text-slate-800">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const I18N = {
+        en: {
+          title: 'Fawaz bin Mohammed Al-Fawaz — Industrial Statesman & Multi-Board Chairman',
+          brandMonogram: 'FA',
+          brandName: 'Fawaz Al-Fawaz',
+          brandSub: 'Riyadh · KSA',
+          portraitMonogram: 'F·M·A',
+          langToggle: 'العربية',
+          'nav.home': 'Home',
+          'nav.biography': 'Biography',
+          'nav.governance': 'Governance',
+          'nav.sustainability': 'Sustainability',
+          'nav.insights': 'Leadership & Media',
+          'nav.connect': 'Executive Office',
+          'hero.eyebrow': 'Riyadh, Kingdom of Saudi Arabia · Corporate Governance & Industrial Leadership',
+          'hero.name': 'Fawaz bin Mohammed Al-Fawaz',
+          'hero.subtitle': 'Industrial Statesman, Corporate Governance Leader & Multi-Board Chairman',
+          'hero.bio': "Fawaz bin Mohammed Al-Fawaz is a veteran Saudi industrial executive and board chairman with more than four decades of leadership spanning corporate finance, petrochemicals, logistics, energy, and corporate governance. Having helped build SABIC's corporate financial architecture over three decades and guided Tasnee as Global CFO and CEO, he currently chairs the boards of SAL Saudi Logistics Services, Saudi Chemical Company Holding, and Maadaniyah, while serving on the boards and audit committees of premier Saudi industrial and Vision 2030 institutions.",
+          'hero.ctaGovernance': 'Explore Governance Portfolio',
+          'hero.ctaBio': 'Executive Press Bio',
+          'hero.portraitTop': 'Official Executive Archive',
+          'hero.portraitName': 'Fawaz M. Al-Fawaz',
+          'hero.portraitMeta': 'B.Sc. King Saud University (1983)',
+          'hero.portraitCaption': 'Official Portrait Slot',
+          'hero.portraitNote': 'Reserved for Office-Approved Photography',
+          'kpi.yearsTitle': 'Years of Executive Leadership',
+          'kpi.yearsSub': 'SABIC, Tasnee & National Boards (1983–Present)',
+          'kpi.chairsTitle': 'Tadawul-Listed Chairmanships',
+          'kpi.chairsSub': 'SAL (4263), SCCH (2230) & Maadaniyah (2220)',
+          'kpi.forbesTitle': 'Forbes ME Sustainability Leaders',
+          'kpi.forbesSub': 'Consecutive Top-10 Ranking (2024 & 2025)',
+          'kpi.ipoTitle': 'SAL IPO Institutional Orders',
+          'kpi.ipoSub': '72× Oversubscribed Tadawul Listing (Nov 2023)',
+          'chairs.eyebrow': 'Listed Boardroom Stewardship',
+          'chairs.title': 'Active Saudi Exchange Chairmanships',
+          'chairs.viewAll': 'View Full 8-Role Governance Portfolio',
+          'chairs.independent': 'Independent Chairman',
+          'chairs.nonExec': 'Non-Executive Chairman',
+          'chairs.salName': 'SAL Saudi Logistics Services',
+          'chairs.salDesc': 'National air-cargo ground handling and logistics champion. Guided from brand launch through the landmark 2023 IPO to SAR 1.708B FY 2025 revenue and SAR 12.83B market capitalization.',
+          'chairs.salTerm': '2021–Present · Reappointed Apr 2026',
+          'chairs.scchName': 'Saudi Chemical Company Holding',
+          'chairs.scchDesc': 'Pharmaceuticals (AJA Pharma), healthcare supplies, and civil/military explosives leader. Delivered SAR 6.88B FY 2025 revenue (+7.9%), SAR 335.3M net income (+15%), and 100% dividend growth.',
+          'chairs.scchTerm': 'Jan 2025 – Dec 2027 (3-Year Term)',
+          'chairs.maadName': 'Maadaniyah (National Metal Mfg.)',
+          'chairs.maadDesc': "Saudi industrial metal manufacturing and casting enterprise. Appointed Chairman in June 2026 to extend industrial governance stewardship across the Kingdom's manufacturing base.",
+          'chairs.maadTerm': 'Jun 2026 – May 2030 (4-Year Term)',
+          'chairs.caseStudy': 'Case Study →',
+          'm2026.eyebrow': 'Recent Record',
+          'm2026.title': '2026 Milestones',
+          'm2026.m1Date': 'April 2026',
+          'm2026.m1Text': 'Reappointed Chairman of SAL Saudi Logistics Services for a new board term.',
+          'm2026.m2Date': 'June 2026',
+          'm2026.m2Text': 'Appointed Chairman of Maadaniyah for a four-year term through May 2030.',
+          'm2026.m3Date': 'September 2026',
+          'm2026.m3Text': 'Completed SAR 684M ($182.4M) Al Rowad divestment to Tahweel Holding.',
+          'm2026.m4Date': 'September 30, 2026',
+          'm2026.m4Text': 'Concluded tenure as Tasnee CEO with formal Board tribute; continues as Board Member.',
+          'bio.eyebrow': 'Executive Biography',
+          'bio.title': 'From Al-Yamamah to the Boardrooms of the Kingdom',
+          'bio.eduTitle': 'Academic Foundation & Executive Education',
+          'bio.ksuYear': 'Class of 1983',
+          'bio.ksuDeg': 'B.Sc. in Accounting & Finance',
+          'bio.ksuInst': 'King Saud University, Riyadh',
+          'bio.execLabel': 'International Centers',
+          'bio.execTitle': 'Advanced Executive Programs',
+          'bio.execTopics': 'Corporate Financial Strategy, Advanced Management, International Treasury, Risk & Governance',
+          'sukuk.eyebrow': 'Pioneering Financial Architecture',
+          'sukuk.title': "The Exit 8 Breakthrough: Building Saudi Arabia's Corporate Sukuk Market",
+          'sukuk.p1': "While championing the Islamization of SABIC's corporate finance operations, Mr. Al-Fawaz proposed a SAR 1 billion sukuk backed by SABIC's iconic Exit 8 headquarters in Riyadh. When Sharia scholar Sheikh Ibn Manea asked whether SABIC would truly sell the building if a merchant offered to buy it—and Mr. Al-Fawaz candidly answered no—the committee rejected the structure.",
+          'sukuk.p2': 'Unwilling to compromise on authenticity or Islamic finance, he and his team spent six months engineering an alternative Special Purpose Vehicle (SPV) backed by marketing commission fees from SABIC Marketing Company—establishing a pioneering corporate sukuk blueprint later adopted by major Saudi issuers including Saudi Electricity Company.',
+          'snap.title': 'Identity Snapshot',
+          'snap.fullNameLabel': 'Full Legal Name',
+          'snap.fullNameVal': 'Fawaz bin Mohammed bin Fawaz Al-Fawaz',
+          'snap.rootsLabel': 'Roots / Hometown',
+          'snap.rootsVal': 'Al-Yamamah, near Al-Kharj',
+          'snap.baseLabel': 'Base',
+          'snap.baseVal': 'Riyadh, Kingdom of Saudi Arabia',
+          'snap.spanLabel': 'Career Span',
+          'snap.spanVal': '43+ Years (1983–Present)',
+          'snap.legacyLabel': 'Executive Legacy',
+          'snap.legacyVal': 'Former CEO & CFO (Tasnee); VP Finance (SABIC)',
+          'timeline.eyebrow': 'Four Decades of Impact',
+          'timeline.title': 'Interactive Executive Timeline',
+          'timeline.tab1': 'The SABIC Era',
+          'timeline.tab2': 'Tasnee Global CFO',
+          'timeline.tab3': 'Tasnee CEO',
+          'timeline.tab4': 'Boardroom Statesman',
+          'gov.eyebrow': 'Institutional Trust',
+          'gov.title': 'Corporate Governance & Boardroom Portfolio',
+          'gov.subtitle': 'Simultaneously chairing three Tadawul-listed enterprises while providing board and audit committee stewardship across national energy, utilities, and Vision 2030 flagship institutions.',
+          'gov.fAll': 'All Active (8)',
+          'gov.fChair': 'Listed Chairmanships (3)',
+          'gov.fBoard': 'Industrial & Energy Boards (2)',
+          'gov.fAudit': 'National & Vision 2030 Audit (3)',
+          'case.eyebrow': 'Quantified Value Creation',
+          'case.title': 'Flagship Chairmanship Case Studies',
+          'archive.eyebrow': 'Regulatory & Corporate Heritage',
+          'archive.title': 'Distinguished Past Boards, Regulatory & Affiliate Legacy (10 Institutions)',
+          'archive.colInst': 'Institution',
+          'archive.colRole': 'Role',
+          'archive.colPeriod': 'Period',
+          'archive.colScope': 'Contribution & Scope',
+          'archive.jvNote': '<strong>Tasnee Executive &amp; Affiliate Governance Tenure (2015–2026):</strong> During his executive tenure at Tasnee, Mr. Al-Fawaz chaired Saudi Acrylic Acid Company (SAAC, from 2020), served on the boards and chaired audit committees of Tasnee &amp; Sahara Olefins Company (TSOC, from 2015) and Saudi Polyolefins Company (SPC), and served on the boards of Cristal and Advanced Metal Industries Cluster Co. (AMIC).',
+          'esg.eyebrow': 'ESG & Industrial Decarbonization',
+          'esg.title': 'Measurable Sustainability & Circular Manufacturing',
+          'esg.subtitle': "Under Mr. Al-Fawaz's CEO leadership at Tasnee, ESG evolved into verified industrial decarbonization, closed-loop circular manufacturing, and Fourth Industrial Revolution adoption—earning consecutive #7 rankings on Forbes Middle East's Sustainability Leaders list in 2024 and 2025.",
+          'esg.forbesTitle': 'Forbes Middle East Sustainability Leaders',
+          'esg.forbesYears': 'Ranked #7 Consecutively in 2024 & 2025',
+          'esg.imgLabel': 'Enterprise ESG Strategy (2024)',
+          'esg.imgCaption': 'Five Pillars: Environmental Stewardship · Health & Safety · Human Capital · Community Impact · Responsible Business',
+          'esg.m1Label': 'GHG Intensity Cut',
+          'esg.m1Desc': 'Overall GHG intensity reduction in 2024 vs. 2023, building on a 4% GHG & 3% energy intensity cut in 2023.',
+          'esg.m2Label': 'Fuel-Gas Conversion',
+          'esg.m2Desc': 'Metric tons of CO₂e eliminated annually by replacing liquid fuel firings with cleaner fuel gas.',
+          'esg.m3Label': 'Solar PV Initiative',
+          'esg.m3Desc': 'Metric tons CO₂e targeted reduction, including the June 2024 Olayan Energy solar agreement.',
+          'esg.m4Label': 'Waste & Circularity',
+          'esg.m4Desc': 'Total generated waste recycled (-18% disposal, +24% recycled; plastic waste cut from 4.3% to 1.1%).',
+          'esg.circEyebrow': 'Closed-Loop Circular Economy',
+          'esg.circTitle': 'Battery-to-Pallet Industrial Recycling',
+          'esg.circDesc': "Tasnee's closed-loop battery recycling program produces 1.5 million car batteries annually while recovering lead and polypropylene from used batteries—manufacturing over 1 million durable plastic pallets that directly replace traditional wooden pallets and reduce industrial waste.",
+          'esg.irEyebrow': 'Fourth Industrial Revolution',
+          'esg.irTitle': 'AI, Drones & Industrial 3D Printing',
+          'esg.irDesc': "Championed enterprise-wide 4IR adoption across manufacturing and supply chains—deploying drones, advanced analytics, artificial intelligence, and industrial additive manufacturing, culminating in Tasnee's first manufactured 3D-printed industrial application in May 2025.",
+          'awards.eyebrow': 'Verified Distinction',
+          'awards.title': 'Honors, Rankings & Institutional Awards',
+          'phil.eyebrow': 'Governance Doctrine',
+          'phil.title': 'Five Core Leadership Principles',
+          'quotes.eyebrow': 'In His Own Words · Verified Archive',
+          'media.eyebrow': 'Public Discourse & Press',
+          'media.title': 'Curated Media, Podcasts & Speaking',
+          'media.fAll': 'All (8)',
+          'media.fForum': 'Forums',
+          'media.fInterview': 'Interviews & Profiles',
+          'media.fBroadcast': 'Podcast & Broadcast',
+          'media.fReport': 'Annual Reports',
+          'podcast.badge': 'Featured Long-Form Conversation · 43 Minutes',
+          'podcast.title': 'Podcast Al-Ghurfa (بودكاست الغرفة — Riyadh Chamber)',
+          'podcast.desc': "A candid 43-minute biographical conversation covering his Al-Yamamah upbringing, declining SAMA in 1983 to join SABIC, engineering the Exit 8 Islamic sukuk SPV, steering Tasnee's financial turnaround, corporate governance discipline, and preparing Saudi youth for industrial automation.",
+          'podcast.cta': 'Watch on YouTube',
+          'endorse.eyebrow': 'Institutional Recognition',
+          'endorse.title': 'Verified Board, Partner & Industry Tributes',
+          'office.eyebrow': 'Formal Correspondence',
+          'office.title': 'Executive Office & Inquiries',
+          'office.subtitle': 'All board, governance advisory, keynote speaking, and tier-one press inquiries are routed formally through the Office of Fawaz bin Mohammed Al-Fawaz in Riyadh.',
+          'office.locLabel': 'Office Location',
+          'office.locVal': 'Riyadh, Kingdom of Saudi Arabia',
+          'office.pressLabel': 'Media & Event Kit',
+          'office.pressVal': '1-Page Verified Executive Press Biography',
+          'office.pressBtn': 'Open Printable Press Bio →',
+          'form.catLabel': 'Inquiry Category',
+          'form.cat1': 'Board & Governance Advisory',
+          'form.cat2': 'Keynote & Forum Invitations',
+          'form.cat3': 'Media & Press Requests',
+          'form.nameLabel': 'Full Name *',
+          'form.orgLabel': 'Institution / Organization *',
+          'form.emailLabel': 'Official Email Address *',
+          'form.msgLabel': 'Message & Details *',
+          'form.submit': 'Submit Formal Inquiry',
+          'footer.name': 'Fawaz bin Mohammed bin Fawaz Al-Fawaz',
+          'footer.sub': 'Industrial Statesman · Corporate Governance Leader · Riyadh, Kingdom of Saudi Arabia',
+          'footer.note': 'Biographical and corporate governance record verified as of December 2026 against Saudi Exchange (Tadawul) disclosures and corporate annual reports.',
+          'modal.eyebrow': 'Official Media Kit',
+          'modal.copy': 'Copy Bio',
+          'modal.copied': 'Copied',
+          'modal.print': 'Print / Save PDF'
+        },
+        ar: {
+          title: 'فواز بن محمد الفواز — قيادي صناعي ومالي ورئيس مجالس إدارة لشركات مدرجة',
+          brandMonogram: 'ف ف',
+          brandName: 'فواز بن محمد الفواز',
+          brandSub: 'الرياض · المملكة العربية السعودية',
+          portraitMonogram: 'ف·م·ف',
+          langToggle: 'English',
+          'nav.home': 'الرئيسية',
+          'nav.biography': 'السيرة الذاتية',
+          'nav.governance': 'الحوكمة ومجالس الإدارة',
+          'nav.sustainability': 'الاستدامة والأثر',
+          'nav.insights': 'القيادة والإعلام',
+          'nav.connect': 'المكتب التنفيذي',
+          'hero.eyebrow': 'الرياض، المملكة العربية السعودية · القيادة الصناعية وحوكمة الشركات',
+          'hero.name': 'فواز بن محمد بن فواز الفواز',
+          'hero.subtitle': 'قيادي صناعي ومالي، ورئيس مجالس إدارة لشركات مدرجة في تداول',
+          'hero.bio': 'يُعد الأستاذ فواز بن محمد بن فواز الفواز أحد أبرز القيادات التنفيذية والمالية ورواد حوكمة الشركات في المملكة العربية السعودية، بخبرة مهنية تمتد لأكثر من أربعة عقود في قطاعات البتروكيماويات والمالية والخدمات اللوجستية والطاقة. وبعد مسيرة ممتدة في سابك وقيادة شركة التصنيع الوطنية رئيساً مالياً وتنفيذياً، يرأس حالياً مجالس إدارة سال السعودية للخدمات اللوجستية والشركة الكيميائية السعودية القابضة ومعدنية، إلى جانب عضويته في مجالس ولجان مراجعة لمؤسسات وطنية كبرى ومشاريع رؤية 2030.',
+          'hero.ctaGovernance': 'استعراض محفظة الحوكمة',
+          'hero.ctaBio': 'السيرة الإعلامية المختصرة',
+          'hero.portraitTop': 'الأرشيف التنفيذي الرسمي',
+          'hero.portraitName': 'فواز بن محمد الفواز',
+          'hero.portraitMeta': 'بكالوريوس جامعة الملك سعود (1983م)',
+          'hero.portraitCaption': 'مساحة الصورة الرسمية',
+          'hero.portraitNote': 'مخصصة للصورة الفوتوغرافية المعتمدة من المكتب',
+          'kpi.yearsTitle': 'عاماً من القيادة التنفيذية',
+          'kpi.yearsSub': 'سابك، تصنيع ومجالس الإدارة الوطنية (1983م–الآن)',
+          'kpi.chairsTitle': 'رئاسات مجالس شركات مدرجة',
+          'kpi.chairsSub': 'سال (4263)، الكيميائية (2230)، معدنية (2220)',
+          'kpi.forbesTitle': 'قادة الاستدامة — فوربس الشرق الأوسط',
+          'kpi.forbesSub': 'المرتبة السابعة لعامين متتاليين (2024م و2025م)',
+          'kpi.ipoTitle': 'سجل أوامر طرح «سال» المؤسسي',
+          'kpi.ipoSub': 'تغطية 72 مرة في السوق المالية السعودية (نوفمبر 2023م)',
+          'chairs.eyebrow': 'قيادة مجالس الشركات المدرجة',
+          'chairs.title': 'رئاسات مجالس الإدارة الحالية في «تداول»',
+          'chairs.viewAll': 'عرض المحفظة الكاملة (8 مناصب حوكمة)',
+          'chairs.independent': 'رئيس مجلس إدارة مستقل',
+          'chairs.nonExec': 'رئيس مجلس إدارة غير تنفيذي',
+          'chairs.salName': 'شركة سال السعودية للخدمات اللوجستية',
+          'chairs.salDesc': 'الرائد الوطني في مناولة الشحن الجوي والخدمات اللوجستية. قادها من إطلاق الهوية مروراً بالطرح التاريخي 2023م وصولاً إلى إيرادات 1.708 مليار ريال في 2025م وقيمة سوقية 12.83 مليار ريال.',
+          'chairs.salTerm': '2021م–الآن · أُعيد تعيينه أبريل 2026م',
+          'chairs.scchName': 'الشركة الكيميائية السعودية القابضة',
+          'chairs.scchDesc': 'رائدة الصناعات الدوائية (أجا فارما) والرعاية الصحية والمتفجرات المدنية والعسكرية. حققت في 2025م إيرادات 6.88 مليار ريال (+7.9%) وصافي ربح 335.3 مليون ريال (+15%) مع مضاعفة التوزيعات النقدية.',
+          'chairs.scchTerm': 'يناير 2025م – ديسمبر 2027م (3 سنوات)',
+          'chairs.maadName': 'الشركة الوطنية لتصنيع وسبك المعادن (معدنية)',
+          'chairs.maadDesc': 'شركة صناعية سعودية مدرجة في قطاع تصنيع وسبك المعادن. عُيّن رئيساً لمجلس إدارتها في يونيو 2026م لتعزيز الحوكمة الصناعية في القاعدة التحويلية للمملكة.',
+          'chairs.maadTerm': 'يونيو 2026م – مايو 2030م (4 سنوات)',
+          'chairs.caseStudy': 'دراسة الأثر ←',
+          'm2026.eyebrow': 'أحدث المحطات',
+          'm2026.title': 'إنجازات عام 2026م',
+          'm2026.m1Date': 'أبريل 2026م',
+          'm2026.m1Text': 'إعادة تعيينه رئيساً لمجلس إدارة شركة سال السعودية للخدمات اللوجستية لدورة جديدة.',
+          'm2026.m2Date': 'يونيو 2026م',
+          'm2026.m2Text': 'تعيينه رئيساً لمجلس إدارة شركة «معدنية» لدورة مدتها أربع سنوات حتى مايو 2030م.',
+          'm2026.m3Date': 'سبتمبر 2026م',
+          'm2026.m3Text': 'إتمام بيع كامل حصة تصنيع في «الرواد التحويلية» لشركة تحويل القابضة بقيمة 684 مليون ريال.',
+          'm2026.m4Date': '30 سبتمبر 2026م',
+          'm2026.m4Text': 'اختتام مسيرته رئيساً تنفيذياً لـ«تصنيع» بتكريم رسمي من المجلس، مع استمراره عضواً بمجلس الإدارة.',
+          'bio.eyebrow': 'السيرة الذاتية التنفيذية',
+          'bio.title': 'من قرية اليمامة إلى مجالس إدارات الشركات الوطنية الكبرى',
+          'bio.eduTitle': 'التأهيل الأكاديمي والبرامج التنفيذية',
+          'bio.ksuYear': 'دفعة 1983م',
+          'bio.ksuDeg': 'بكالوريوس المالية والمحاسبة',
+          'bio.ksuInst': 'جامعة الملك سعود، الرياض',
+          'bio.execLabel': 'مراكز دولية متخصصة',
+          'bio.execTitle': 'برامج تنفيذية متقدمة',
+          'bio.execTopics': 'الاستراتيجيات المالية للشركات، الإدارة المتقدمة، الخزينة الدولية، إدارة المخاطر والحوكمة',
+          'sukuk.eyebrow': 'ريادة الهندسة المالية الإسلامية',
+          'sukuk.title': 'محطة «مخرج 8»: تأسيس سوق صكوك الشركات السعودية',
+          'sukuk.p1': 'خلال قيادته لمسار أسلمة العمليات المالية في سابك، اقترح الأستاذ فواز الفواز إصدار صكوك بقيمة مليار ريال بضمان مبنى سابك الرئيسي في مخرج 8 بالرياض. وحين سأله الشيخ ابن منيع عما إذا كانت سابك ستبيع المبنى فعلاً لو طلب أحد التجار شراءه، أجاب بصراحة بأنها لن تبيعه، فرفضت اللجنة الشرعية الهيكلة.',
+          'sukuk.p2': 'وبدلاً من التراجع، عكف وفريقه ستة أشهر على ابتكار شركة ذات غرض خاص (SPV) مدعومة بعمولات التسويق من شركة سابك للتسويق، ليؤسس نموذجاً رائداً لصكوك الشركات تبنته لاحقاً كبريات الشركات السعودية ومنها الشركة السعودية للكهرباء.',
+          'snap.title': 'بطاقة الهوية التنفيذية',
+          'snap.fullNameLabel': 'الاسم الكامل',
+          'snap.fullNameVal': 'فواز بن محمد بن فواز الفواز',
+          'snap.rootsLabel': 'الجذور والنشأة',
+          'snap.rootsVal': 'قرية اليمامة، قرب الخرج',
+          'snap.baseLabel': 'المقر',
+          'snap.baseVal': 'الرياض، المملكة العربية السعودية',
+          'snap.spanLabel': 'الخبرة المهنية',
+          'snap.spanVal': 'أكثر من 43 عاماً (1983م–الآن)',
+          'snap.legacyLabel': 'الإرث التنفيذي',
+          'snap.legacyVal': 'الرئيس التنفيذي والمالي السابق (تصنيع)؛ نائب الرئيس للمالية (سابك)',
+          'timeline.eyebrow': 'أربعة عقود من الأثر المؤسسي',
+          'timeline.title': 'الخط الزمني التفاعلي للمسيرة المهنية',
+          'timeline.tab1': 'حقبة سابك',
+          'timeline.tab2': 'الرئيس المالي لتصنيع',
+          'timeline.tab3': 'الرئيس التنفيذي لتصنيع',
+          'timeline.tab4': 'رجل مجالس الإدارة',
+          'gov.eyebrow': 'الثقة المؤسسية',
+          'gov.title': 'محفظة حوكمة الشركات ومجالس الإدارة',
+          'gov.subtitle': 'يرأس ثلاث شركات مدرجة في تداول بالتوازي مع عضوية مجالس الإدارة ورئاسة لجان المراجعة في مؤسسات الطاقة والكهرباء ومشاريع رؤية 2030 الاستراتيجية.',
+          'gov.fAll': 'جميع المناصب النشطة (8)',
+          'gov.fChair': 'رئاسات الشركات المدرجة (3)',
+          'gov.fBoard': 'مجالس الصناعة والطاقة (2)',
+          'gov.fAudit': 'لجان المراجعة الوطنية ورؤية 2030 (3)',
+          'case.eyebrow': 'صناعة القيمة بالأرقام',
+          'case.title': 'دراسات أثر رئاسات مجالس الإدارة',
+          'archive.eyebrow': 'الإرث التنظيمي والمؤسسي',
+          'archive.title': 'سجل مجالس الإدارة واللجان التنظيمية السابقة (10 مؤسسات)',
+          'archive.colInst': 'المؤسسة',
+          'archive.colRole': 'المنصب',
+          'archive.colPeriod': 'الفترة',
+          'archive.colScope': 'الإسهام والنطاق',
+          'archive.jvNote': '<strong>حوكمة شركات تصنيع التابعة والمشاريع المشتركة (2015–2026م):</strong> خلال فترته التنفيذية في تصنيع، ترأس مجلس إدارة الشركة السعودية لحامض الأكريليك (SAAC منذ 2020م)، وشارك في مجالس إدارة وترأس لجان مراجعة شركة تصنيع والصحراء للأوليفينات (TSOC منذ 2015م) والشركة السعودية للبولي أوليفينات (SPC)، إضافة إلى عضوية مجلسي إدارة كريستل وشركة مجمع الصناعات المعدنية المتطورة (AMIC).',
+          'esg.eyebrow': 'الاستدامة وإزالة الكربون الصناعي',
+          'esg.title': 'استدامة مقاسة وتصنيع دائري متقدم',
+          'esg.subtitle': 'تحت قيادته التنفيذية في تصنيع، تحولت ممارسات الاستدامة (ESG) إلى خفض موثق للانبعاثات وتصنيع دائري وتبنٍ لتقنيات الثورة الصناعية الرابعة، ليحل في المرتبة السابعة ضمن قائمة فوربس الشرق الأوسط لقادة الاستدامة لعامي 2024م و2025م.',
+          'esg.forbesTitle': 'قادة الاستدامة — فوربس الشرق الأوسط',
+          'esg.forbesYears': 'المرتبة السابعة لعامين متتاليين (2024م و2025م)',
+          'esg.imgLabel': 'استراتيجية الاستدامة المؤسسية (2024م)',
+          'esg.imgCaption': 'خمس ركائز: الإشراف البيئي · الصحة والسلامة · تنمية رأس المال البشري · الأثر المجتمعي · الأعمال المسؤولة',
+          'esg.m1Label': 'خفض كثافة الغازات الدفيئة',
+          'esg.m1Desc': 'انخفاض كثافة الانبعاثات الكلية في 2024م مقارنة بـ2023م، استكمالاً لخفض 4% من الانبعاثات و3% من كثافة الطاقة في 2023م.',
+          'esg.m2Label': 'التحول إلى غاز الوقود',
+          'esg.m2Desc': 'طن متري من مكافئ ثاني أكسيد الكربون يتم تجنبها سنوياً باستبدال الوقود السائل بغاز الوقود النظيف.',
+          'esg.m3Label': 'مبادرات الطاقة الشمسية',
+          'esg.m3Desc': 'طن متري من مكافئ ثاني أكسيد الكربون مستهدف خفضها، بما في ذلك اتفاقية العليان للطاقة في يونيو 2024م.',
+          'esg.m4Label': 'إعادة تدوير النفايات',
+          'esg.m4Desc': 'من إجمالي النفايات المنتجة أُعيد تدويرها (-18% تخلص، +24% تدوير؛ وخفض نفايات البلاستيك من 4.3% إلى 1.1%).',
+          'esg.circEyebrow': 'الاقتصاد الدائري المغلق',
+          'esg.circTitle': 'إعادة تدوير البطاريات لإنتاج الطبليات البلاستيكية',
+          'esg.circDesc': 'ينتج برنامج تصنيع المغلق 1.5 مليون بطارية سيارات سنوياً مع استرجاع الرصاص والبولي بروبيلين من البطاريات المستعملة لتصنيع أكثر من مليون طبلية بلاستيكية تحل محل الطبليات الخشبية وتحد من النفايات.',
+          'esg.irEyebrow': 'الثورة الصناعية الرابعة',
+          'esg.irTitle': 'الذكاء الاصطناعي والدرونز والطباعة ثلاثية الأبعاد',
+          'esg.irDesc': 'قاد تبني تقنيات الثورة الصناعية الرابعة في التصنيع وسلاسل الإمداد عبر الطائرات المسيرة والتحليلات المتقدمة والذكاء الاصطناعي، متوّجاً بأول تطبيق صناعي مُصنّع بالطباعة ثلاثية الأبعاد في تصنيع في مايو 2025م.',
+          'awards.eyebrow': 'تكريم موثق',
+          'awards.title': 'التصنيفات والجوائز المؤسسية',
+          'phil.eyebrow': 'منهجية القيادة والحوكمة',
+          'phil.title': 'خمسة مبادئ قيادية راسخة',
+          'quotes.eyebrow': 'من أقواله الموثقة · الأرشيف الإعلامي',
+          'media.eyebrow': 'الحضور الفكري والإعلامي',
+          'media.title': 'اللقاءات المختارة، البودكاست والمنتديات',
+          'media.fAll': 'الكل (8)',
+          'media.fForum': 'المنتديات',
+          'media.fInterview': 'المقابلات والتقارير',
+          'media.fBroadcast': 'البودكاست والبث',
+          'media.fReport': 'التقارير السنوية',
+          'podcast.badge': 'حوار مطوّل مختار · 43 دقيقة',
+          'podcast.title': 'بودكاست الغرفة — غرفة الرياض',
+          'podcast.desc': 'لقاء توثيقي صريح يستعرض نشأته في قرية اليمامة، واعتذاره عن العمل في «ساما» عام 1983م للانضمام إلى سابك، وقصة صكوك مبنى مخرج 8، وتحول تصنيع المالي، وفلسفة الحوكمة، ومستقبل الشباب السعودي أمام الأتمتة الصناعية.',
+          'podcast.cta': 'مشاهدة اللقاء على يوتيوب',
+          'endorse.eyebrow': 'شهادات مؤسسية موثقة',
+          'endorse.title': 'إشادات مجالس الإدارة والشركاء والقطاع',
+          'office.eyebrow': 'المراسلات الرسمية',
+          'office.title': 'المكتب التنفيذي والتواصل',
+          'office.subtitle': 'تُوجّه جميع طلبات استشارات مجالس الإدارة والحوكمة، ودعوات المتحدثين الرئيسيين، والطلبات الإعلامية رسمياً عبر مكتب الأستاذ فواز بن محمد الفواز في الرياض.',
+          'office.locLabel': 'مقر المكتب',
+          'office.locVal': 'الرياض، المملكة العربية السعودية',
+          'office.pressLabel': 'الملف الإعلامي للمنتديات',
+          'office.pressVal': 'سيرة إعلامية تنفيذية موثقة (صفحة واحدة)',
+          'office.pressBtn': 'فتح السيرة القابلة للطباعة ←',
+          'form.catLabel': 'تصنيف الطلب',
+          'form.cat1': 'مجالس الإدارة واستشارات الحوكمة',
+          'form.cat2': 'دعوات المتحدثين والمنتديات',
+          'form.cat3': 'الطلبات الإعلامية والصحفية',
+          'form.nameLabel': 'الاسم الكامل *',
+          'form.orgLabel': 'الجهة / المؤسسة *',
+          'form.emailLabel': 'البريد الإلكتروني الرسمي *',
+          'form.msgLabel': 'تفاصيل الطلب *',
+          'form.submit': 'إرسال الطلب الرسمي',
+          'footer.name': 'فواز بن محمد بن فواز الفواز',
+          'footer.sub': 'قيادي صناعي ومالي · رائد حوكمة الشركات · الرياض، المملكة العربية السعودية',
+          'footer.note': 'سجل السيرة الذاتية والحوكمة موثق حتى ديسمبر 2026م استناداً إلى إفصاحات السوق المالية السعودية (تداول) والتقارير السنوية للشركات.',
+          'modal.eyebrow': 'الملف الإعلامي الرسمي',
+          'modal.copy': 'نسخ السيرة',
+          'modal.copied': 'تم النسخ',
+          'modal.print': 'طباعة / حفظ PDF'
+        }
+      };
+
+      const BIO_COPY = {
+        en: [
+          "With a career spanning more than 40 years at the forefront of Saudi Arabia's industrial and economic evolution, <strong>Fawaz bin Mohammed Al-Fawaz</strong> is widely recognized as a trusted leader in corporate finance, strategic restructuring, and boardroom governance. Raised in the agricultural village of Al-Yamamah near Al-Kharj—an upbringing he credits with instilling patience, discipline, and direct execution—he earned his Bachelor's degree in Accounting and Finance from King Saud University in 1983.",
+          "Mr. Al-Fawaz spent more than three decades at <strong>Saudi Basic Industries Corporation (SABIC)</strong> (1983–2015), advancing from accounting and finance roles in SABIC Marketing to Assistant Vice President of Finance, General Manager of Accounting and Shared Services, General Manager of Corporate Finance, and <strong>Vice President of Finance</strong> (2010–2015). During his tenure, he played a pioneering role in transitioning corporate financing to Sharia-compliant structures, helping build Saudi Arabia's corporate <em>sukuk</em> market, while representing SABIC on affiliate boards across Saudi Arabia, Bahrain, India, and the Netherlands.",
+          "In April 2015, he joined the <strong>National Industrialization Company (Tasnee)</strong>—Saudi Arabia's first industrial joint-stock company fully owned by the private sector—as <strong>Global CFO and Executive Vice President of Finance and Support Functions</strong>. Over nine years as CFO, he strengthened Tasnee's financial architecture, helped execute the landmark 2019 Tronox–Cristal transaction and SAR 3 billion Murabaha refinancing, and embedded modern digitalization and governance controls. Appointed <strong>Chief Executive Officer of Tasnee</strong> in April 2024, he led major debt restructuring, strategic portfolio refocusing, and industry-recognized decarbonization—earning the <strong>#7 ranking</strong> on <em>Forbes Middle East's</em> Sustainability Leaders list in both <strong>2024 and 2025</strong>. Following his executive retirement from Tasnee in September 2026, he continues to serve as a member of Tasnee's Board of Directors.",
+          "Beyond his executive career, Mr. Al-Fawaz plays a central role in Saudi corporate governance. He serves as <strong>Chairman of the Board</strong> of <strong>SAL Saudi Logistics Services Company</strong>, <strong>Saudi Chemical Company Holding</strong>, and <strong>Maadaniyah</strong>, alongside board and audit committee leadership at <strong>TAQA</strong>, <strong>Saudi Electricity Company</strong>, <strong>NEOM Green Hydrogen Company</strong>, and <strong>THE RIG Company</strong>. Earlier in his governance career, he served two consecutive terms on the Consultancy/Advisory Committee of the <strong>Capital Market Authority (CMA)</strong>, contributed to <strong>SOCPA's IFRS Transition Committee</strong>, and chaired <strong>Saudia Cargo</strong>."
+        ],
+        ar: [
+          "يُعد الأستاذ <strong>فواز بن محمد بن فواز الفواز</strong> أحد أبرز القيادات التنفيذية والمالية ورواد حوكمة الشركات في المملكة العربية السعودية، بخبرة مهنية تمتد لأكثر من أربعين عاماً في قطاعات البتروكيماويات، والمالية، والخدمات اللوجستية، والطاقة، والصناعات التحويلية. نشأ في قرية اليمامة الزراعية قرب الخرج، وتخرّج في جامعة الملك سعود عام 1983م حاصلاً على درجة البكالوريوس في المالية والمحاسبة، وعزّز مسيرته ببرامج تنفيذية متقدمة في القيادة، والاستراتيجيات المالية للشركات، وحوكمة الشركات، وإدارة المخاطر والخزينة الدولية.",
+          "أمضى أكثر من ثلاثة عقود في <strong>الشركة السعودية للصناعات الأساسية (سابك)</strong> (1983–2015م)، تدرّج خلالها في مناصب قيادية ومالية متقدمة حتى تولى منصب <strong>نائب الرئيس للمالية</strong> (2010–2015م)، وأسهم بدور محوري في تطوير حلول التمويل الإسلامي وهيكلة الصكوك للشركات السعودية، ومثّل سابك في مجالس إدارات شركات تابعة في المملكة والبحرين والهند وهولندا.",
+          "وفي أبريل 2015م، انضم إلى <strong>شركة التصنيع الوطنية (تصنيع)</strong>—أول شركة مساهمة صناعية مملوكة بالكامل للقطاع الخاص السعودي—نائباً للرئيس التنفيذي للمالية والخدمات المساندة، قبل أن يتولى منصب <strong>الرئيس التنفيذي</strong> للشركة من أبريل 2024م حتى تقاعده التنفيذي في سبتمبر 2026م مع استمراره عضواً في مجلس الإدارة؛ وخلال قيادته اختارته مجلة <em>فوربس الشرق الأوسط</em> في <strong>المرتبة السابعة</strong> ضمن قائمة «قادة الاستدامة في الشرق الأوسط» لعامي <strong>2024م و2025م</strong> على التوالي.",
+          "ويشغل الأستاذ فواز الفواز حالياً رئاسة مجالس إدارة ثلاث شركات مدرجة في السوق المالية السعودية (تداول)، هي: <strong>شركة سال السعودية للخدمات اللوجستية (سال)</strong>، و<strong>الشركة الكيميائية السعودية القابضة</strong>، و<strong>الشركة الوطنية لتصنيع وسبك المعادن (معدنية)</strong>، إلى جانب عضويته في مجلس إدارة <strong>التصنيع الوطنية</strong>، وعضوية مجلس الإدارة ورئاسة لجنة المراجعة في <strong>طاقة (TAQA)</strong>، وعضوية لجنة المراجعة في <strong>الشركة السعودية للكهرباء</strong>، ورئاسة لجان المراجعة في <strong>نيوم للهيدروجين الأخضر</strong> و<strong>ذا ريج (THE RIG)</strong>، كما سبق له عضوية اللجنة الاستشارية لهيئة السوق المالية لدورتين متتاليتين ولجنة التحول للمعايير الدولية (IFRS) في سوكبا ورئاسة مجلس إدارة <strong>السعودية للشحن</strong>."
+        ]
+      };
+
+      const ERAS = {
+        sabic: {
+          period: '1983 – 2015',
+          en: {
+            title: 'The SABIC Era: Building Corporate Finance & Pioneering Islamic Sukuk',
+            org: 'Saudi Basic Industries Corporation (SABIC)',
+            summary: 'Over 32 years at Saudi Arabia’s flagship petrochemical corporation, Mr. Al-Fawaz rose systematically from SABIC Marketing accounting roles to Vice President of Finance (2010–2015), pioneering Sharia-compliant corporate financing and representing SABIC across international affiliate boards.',
+            roles: [
+              'Jan 2010 – Mar 2015: Vice President of Finance (Corporate Finance / CFO), SABIC Head Office',
+              '2004 – 2009: General Manager of Corporate Finance, SABIC',
+              '2000 – 2004: General Manager of Accounting / Shared Services Financial, SABIC',
+              '1996 – 1999: Assistant Vice President of Finance, SABIC Marketing Company Ltd.',
+              '1983 – 1995: Progressive Accounting & Financial Roles, SABIC Marketing Company Ltd.'
+            ],
+            highlights: [
+              'Engineered SABIC’s pioneering SPV corporate sukuk structure backed by marketing commission fees.',
+              'Navigated joint-venture Islamic financing structures with global partners including Shell and Exxon.',
+              'Served on domestic and global affiliate boards across Saudi Arabia, Bahrain, India, and the Netherlands.'
+            ]
+          },
+          ar: {
+            title: 'حقبة سابك: بناء المالية المؤسسية وريادة صكوك الشركات',
+            org: 'الشركة السعودية للصناعات الأساسية (سابك)',
+            summary: 'على مدى 32 عاماً في كبرى شركات البتروكيماويات في المملكة، تدرّج الأستاذ فواز الفواز من المحاسبة والمالية في سابك للتسويق حتى منصب نائب الرئيس للمالية (2010–2015م)، مبتكراً هياكل التمويل الإسلامي وممثلاً سابك في مجالس إدارة دولية.',
+            roles: [
+              'يناير 2010 – مارس 2015م: نائب الرئيس للمالية، المركز الرئيسي لسابك',
+              '2004 – 2009م: مدير عام تمويل الشركات، سابك',
+              '2000 – 2004م: مدير عام المحاسبة والخدمات المالية المشتركة، سابك',
+              '1996 – 1999م: مساعد نائب الرئيس للمالية، شركة سابك للتسويق المحدودة',
+              '1983 – 1995م: مناصب محاسبية ومالية متدرجة، شركة سابك للتسويق المحدودة'
+            ],
+            highlights: [
+              'ابتكار هيكل شركة ذات غرض خاص (SPV) لإصدار صكوك إسلامية مدعومة بعمولات سابك للتسويق.',
+              'تطوير هياكل التمويل المتوافق مع الشريعة مع شركاء عالميين مثل شل وإكسون.',
+              'عضوية مجالس إدارة شركات تابعة في المملكة والبحرين والهند وهولندا.'
+            ]
+          }
+        },
+        'tasnee-cfo': {
+          period: 'Apr 2015 – Mar 2024',
+          en: {
+            title: 'Tasnee Global CFO: Balance-Sheet Turnaround & Global M&A',
+            org: 'National Industrialization Company (Tasnee)',
+            summary: 'Recruited in April 2015 to strengthen Tasnee’s financial architecture, he led balance-sheet deleveraging, landmark global M&A execution, long-term Islamic refinancing, and digitalization/ESG governance frameworks.',
+            roles: [
+              'Apr 2015 – Mar 2024: Global CFO & Executive Vice President of Finance and Support Functions'
+            ],
+            highlights: [
+              'Key financial executive in the April 2019 Tronox–Cristal TiO₂ transaction: $1.673B (SAR 6.274B) cash + ~24% equity in Tronox Holdings plc.',
+              'Secured a 10-year SAR 3 billion Murabaha refinancing facility in 2019 with SABB and Riyad Bank.',
+              'Oversaw Tasnee’s 2019 MSCI Emerging Markets Index inclusion and commissioning of MENA’s first Titanium Sponge Project in Yanbu (15,600 tons/yr with Toho Titanium).'
+            ]
+          },
+          ar: {
+            title: 'الرئيس المالي لتصنيع: إعادة هيكلة الميزانية وصفقات عالمية كبرى',
+            org: 'شركة التصنيع الوطنية (تصنيع)',
+            summary: 'انضم في أبريل 2015م لتعزيز البنية المالية لتصنيع، فقَاد خفض المديونية، وإتمام صفقات استحواذ ودمج عالمية، وإعادة التمويل الإسلامي طويل الأجل، وتحديث أنظمة الرقابة والتحول الرقمي.',
+            roles: [
+              'أبريل 2015 – مارس 2024م: نائب الرئيس التنفيذي للمالية والخدمات المساندة (الرئيس المالي للمجموعة)'
+            ],
+            highlights: [
+              'دور محوري في إتمام صفقة ترونوكس–كريستل في أبريل 2019م بقيمة 1.673 مليار دولار نقداً (~6.274 مليار ريال) وحصة تقارب 24% في ترونوكس.',
+              'إبرام اتفاقية إعادة تمويل مرابحة لمدة 10 سنوات بقيمة 3 مليارات ريال مع بنكي ساب والرياض في 2019م.',
+              'مواكبة إدراج تصنيع في مؤشر MSCI للأسواق الناشئة وبدء تشغيل أول مشروع لإسفنج التيتانيوم في المنطقة بينبع (15,600 طن سنوياً مع توهو تيتانيوم).'
+            ]
+          }
+        },
+        'tasnee-ceo': {
+          period: 'Apr 2024 – Sep 2026',
+          en: {
+            title: 'Tasnee Chief Executive Officer: Structural Discipline & ESG Leadership',
+            org: 'National Industrialization Company (Tasnee)',
+            summary: 'Navigating a challenging global petrochemical and titanium downcycle, Mr. Al-Fawaz focused decisively on controllable internal levers—cutting debt, refocusing the portfolio on core petrochemicals, expanding olefin capacity, and achieving top-10 regional sustainability leadership.',
+            roles: [
+              'Apr 1, 2024 – Sep 30, 2026: Chief Executive Officer & Executive Board Member (Continues as Board Member)'
+            ],
+            highlights: [
+              '2025 Acrylic Complex debt restructuring: refinanced SAR 1.309B of SAR 3.07B, cutting debt by ~SAR 1B and booking SAR 1.06B in Tasnee non-cash gains.',
+              'Completed SAR 684M ($182.4M) divestment of 100% of Al Rowad Industrial Transformation Co. to Tahweel Holding in September 2026.',
+              'Oversaw record 2024 cracker/HDPE production, $700M Ethylene Cracker brownfield expansion (>20% capacity), Jazan Second Furnace, and consecutive Forbes ME #7 Sustainability rankings.'
+            ]
+          },
+          ar: {
+            title: 'الرئيس التنفيذي لتصنيع: الانضباط الهيكلي وريادة الاستدامة',
+            org: 'شركة التصنيع الوطنية (تصنيع)',
+            summary: 'في ظل دورة عالمية صعبة لقطاعي البتروكيماويات والتيتانيوم، ركّز على العناصر الداخلية القابلة للتحكم: خفض الديون، والتركيز على البتروكيماويات الأساسية، وتوسعة الطاقات الإنتاجية، وتحقيق الصدارة الإقليمية في الاستدامة.',
+            roles: [
+              '1 أبريل 2024 – 30 سبتمبر 2026م: الرئيس التنفيذي وعضو مجلس الإدارة (يستمر عضواً في مجلس الإدارة)'
+            ],
+            highlights: [
+              'إعادة هيكلة قروض مجمع الأكريليك عام 2025م: خفض الديون بنحو مليار ريال وتسجيل مكاسب غير نقدية حصة تصنيع منها 1.06 مليار ريال.',
+              'إتمام بيع 100% من شركة الرواد التحويلية لشركة تحويل القابضة في سبتمبر 2026م بقيمة 684 مليون ريال (182.4 مليون دولار).',
+              'تحقيق معدلات إنتاج قياسية في 2024م، وقيادة توسعة وحدة التكسير بقيمة 700 مليون دولار (>20% طاقة إضافية)، والفرن الثاني في جازان، والمرتبة السابعة في فوربس للاستدامة لعامين.'
+            ]
+          }
+        },
+        statesman: {
+          period: 'Oct 2026 – Present',
+          en: {
+            title: 'Multi-Board Chairman & Vision 2030 Governance Statesman',
+            org: 'Saudi Exchange Listed Boards & National Strategic Institutions',
+            summary: 'Following his executive retirement from Tasnee with a formal Saudi Exchange Board tribute, Mr. Al-Fawaz serves full-time as one of Saudi Arabia’s foremost boardroom statesmen—chairing three Tadawul-listed companies and safeguarding audit governance across national industrial and Vision 2030 ventures.',
+            roles: [
+              'Chairman: SAL Saudi Logistics Services (4263), Saudi Chemical Holding (2230), Maadaniyah (2220)',
+              'Board Member: Tasnee (2060) & TAQA (also Audit Committee Chairman)',
+              'Audit Committee Oversight: Saudi Electricity Company, NEOM Green Hydrogen Company, THE RIG Company'
+            ],
+            highlights: [
+              'Reappointed Chairman of SAL in April 2026 following +66% total shareholder return from IPO through end-2025.',
+              'Led SCCH to SAR 6.88B revenue and 100% cash dividend growth in his first year as Chairman (2025–2026).',
+              'Appointed Chairman of Maadaniyah in June 2026 for a four-year term running through May 2030.'
+            ]
+          },
+          ar: {
+            title: 'رئيس مجالس الإدارة ورائد حوكمة رؤية 2030',
+            org: 'شركات مدرجة في تداول ومؤسسات وطنية استراتيجية',
+            summary: 'عقب تقاعده التنفيذي من تصنيع مع إشادة رسمية من مجلس الإدارة عبر تداول، يتفرغ الأستاذ فواز الفواز لقيادة مجالس إدارات ثلاث شركات مدرجة والإشراف على لجان المراجعة في مؤسسات الطاقة ومشاريع رؤية 2030.',
+            roles: [
+              'رئيس مجلس الإدارة: سال السعودية (4263)، الكيميائية القابضة (2230)، معدنية (2220)',
+              'عضو مجلس الإدارة: التصنيع الوطنية (2060)، وشركة طاقة (ورئيس لجنة المراجعة)',
+              'لجان المراجعة: الشركة السعودية للكهرباء، نيوم للهيدروجين الأخضر، شركة ذا ريج (THE RIG)'
+            ],
+            highlights: [
+              'إعادة تعيينه رئيساً لمجلس إدارة سال في أبريل 2026م بعد تحقيق عائد إجمالي للمساهمين +66% منذ الطرح وحتى نهاية 2025م.',
+              'قيادة الكيميائية السعودية القابضة إلى إيرادات 6.88 مليار ريال ومضاعفة التوزيعات النقدية بنسبة 100%.',
+              'تعيينه رئيساً لمجلس إدارة معدنية في يونيو 2026م لدورة تمتد حتى مايو 2030م.'
+            ]
+          }
+        }
+      };
+
+      const GOVERNANCE_ROLES = [
+        {
+          id: 'sal',
+          category: 'chairmanship',
+          ticker: 'Tadawul: 4263',
+          en: { org: 'SAL Saudi Logistics Services Co.', role: 'Chairman of the Board (Independent)', tenure: '2021–Present · Reappointed Apr 2026', sector: 'Air-cargo ground handling & national logistics champion; SAR 12.83B market cap (end-2025).' },
+          ar: { org: 'شركة سال السعودية للخدمات اللوجستية', role: 'رئيس مجلس الإدارة (مستقل)', tenure: '2021م–الآن · أُعيد تعيينه أبريل 2026م', sector: 'الرائد الوطني في مناولة الشحن الجوي والخدمات اللوجستية؛ قيمة سوقية 12.83 مليار ريال (نهاية 2025م).' }
+        },
+        {
+          id: 'scch',
+          category: 'chairmanship',
+          ticker: 'Tadawul: 2230',
+          en: { org: 'Saudi Chemical Company Holding', role: 'Chairman of the Board (Independent)', tenure: 'Jan 2025 – Dec 2027 (Prev. Board/Audit 2019–2024)', sector: 'Pharmaceuticals (AJA Pharma), healthcare & explosives; SAR 6.88B FY 2025 revenue.' },
+          ar: { org: 'الشركة الكيميائية السعودية القابضة', role: 'رئيس مجلس الإدارة (مستقل)', tenure: 'يناير 2025 – ديسمبر 2027م (سابقاً عضو ورئيس مراجعة 2019–2024م)', sector: 'الصناعات الدوائية (أجا فارما) والرعاية الصحية والمتفجرات؛ إيرادات 6.88 مليار ريال في 2025م.' }
+        },
+        {
+          id: 'maadaniyah',
+          category: 'chairmanship',
+          ticker: 'Tadawul: 2220',
+          en: { org: 'Maadaniyah (National Metal Mfg.)', role: 'Chairman of the Board (Non-Executive)', tenure: 'Jun 8, 2026 – May 24, 2030 (4-Year Term)', sector: 'Saudi industrial metal manufacturing and casting listed enterprise.' },
+          ar: { org: 'الشركة الوطنية لتصنيع وسبك المعادن (معدنية)', role: 'رئيس مجلس الإدارة (غير تنفيذي)', tenure: '8 يونيو 2026 – 24 مايو 2030م (4 سنوات)', sector: 'شركة صناعية سعودية مدرجة في قطاع تصنيع وسبك المعادن.' }
+        },
+        {
+          id: 'tasnee',
+          category: 'board',
+          ticker: 'Tadawul: 2060',
+          en: { org: 'National Industrialization Co. (Tasnee)', role: 'Board Member', tenure: 'Continuing Term (Transitioned from CEO Oct 1, 2026)', sector: 'First 100% private-sector Saudi industrial joint-stock company; petrochemicals & titanium.' },
+          ar: { org: 'شركة التصنيع الوطنية (تصنيع)', role: 'عضو مجلس الإدارة', tenure: 'دورة مستمرة (عقب التقاعد التنفيذي 1 أكتوبر 2026م)', sector: 'أول شركة مساهمة صناعية مملوكة بالكامل للقطاع الخاص؛ البتروكيماويات والتيتانيوم.' }
+        },
+        {
+          id: 'taqa',
+          category: 'board',
+          ticker: 'Energy Services',
+          en: { org: 'Industrialization & Energy Services (TAQA)', role: 'Board Member & Audit Committee Chairman', tenure: 'Apr/May 2015 – Present', sector: 'Leading Saudi oil, gas, and energy services enterprise.' },
+          ar: { org: 'شركة التصنيع وخدمات الطاقة (طاقة)', role: 'عضو مجلس الإدارة ورئيس لجنة المراجعة', tenure: 'أبريل/مايو 2015م – الآن', sector: 'شركة سعودية رائدة في خدمات النفط والغاز والطاقة.' }
+        },
+        {
+          id: 'sec',
+          category: 'audit',
+          ticker: 'Listed Utility',
+          en: { org: 'Saudi Electricity Company (SEC)', role: 'Member of the Audit Committee', tenure: 'Jan 2024 – Present', sector: 'National listed electric utility serving the Kingdom.' },
+          ar: { org: 'الشركة السعودية للكهرباء', role: 'عضو لجنة المراجعة', tenure: 'يناير 2024م – الآن', sector: 'الشركة الوطنية المدرجة لخدمات الطاقة الكهربائية.' }
+        },
+        {
+          id: 'nghc',
+          category: 'audit',
+          ticker: 'Vision 2030',
+          en: { org: 'NEOM Green Hydrogen Company (NGHC)', role: 'Chairman of the Audit Committee', tenure: 'Active per Tasnee 2024 Annual Report', sector: 'Flagship green hydrogen industrial and clean energy venture.' },
+          ar: { org: 'شركة نيوم للهيدروجين الأخضر', role: 'رئيس لجنة المراجعة', tenure: 'نشط وفق التقرير السنوي لتصنيع 2024م', sector: 'مشروع صناعي استراتيجي رائد للطاقة النظيفة والهيدروجين الأخضر.' }
+        },
+        {
+          id: 'therig',
+          category: 'audit',
+          ticker: 'Vision 2030',
+          en: { org: 'THE RIG Company', role: 'Chairman of the Audit Committee', tenure: 'Active per Tasnee 2024 Annual Report', sector: 'Major Saudi strategic development enterprise.' },
+          ar: { org: 'شركة ذا ريج (THE RIG)', role: 'رئيس لجنة المراجعة', tenure: 'نشط وفق التقرير السنوي لتصنيع 2024م', sector: 'مؤسسة تطوير استراتيجية كبرى في المملكة.' }
+        }
+      ];
+
+      const CASE_STUDIES = {
+        sal: {
+          en: {
+            title: 'SAL Saudi Logistics Services (Tadawul: 4263)',
+            badge: 'Independent Chairman · 2021–Present',
+            summary: 'From delivering the keynote at SAL’s December 2019 brand launch to chairing its historic November 1, 2023 Tadawul IPO and post-listing expansion, Mr. Al-Fawaz has guided SAL as the Kingdom’s National Logistics Champion—reappointed Chairman in April 2026 alongside Vice Chairman Mohammad Abunayyan.',
+            metrics: [
+              { val: 'SAR 2.544B', label: 'IPO Proceeds at SAR 106/sh (72× Oversubscribed)' },
+              { val: 'SAR 1.708B', label: 'FY 2025 Revenue (+5% YoY) · SAR 698M Net Profit (+6%)' },
+              { val: '+66% TSR', label: 'Total Shareholder Return (IPO to End-2025)' },
+              { val: 'SAR 5.2B', label: 'Capex Roadmap (incl. 1.5M sqm Falcon City, SAR 4.1B)' }
+            ],
+            chartTitle: 'SAL Financial Performance (SAR Millions)',
+            chartBadge: 'Audited FY24 vs FY25',
+            chartType: 'bar',
+            labels: ['Revenue (SAR M)', 'Net Profit (SAR M)'],
+            datasets: [
+              { label: 'FY 2024', data: [1600, 661], backgroundColor: '#1E3A63' },
+              { label: 'FY 2025', data: [1708, 698], backgroundColor: '#B89552' }
+            ]
+          },
+          ar: {
+            title: 'شركة سال السعودية للخدمات اللوجستية (تداول: 4263)',
+            badge: 'رئيس مجلس إدارة مستقل · 2021م–الآن',
+            summary: 'من إلقاء الكلمة الرئيسية في إطلاق هوية سال في ديسمبر 2019م، إلى قيادة طرحها التاريخي في تداول في 1 نوفمبر 2023م وتوسعها المستمر، قاد الأستاذ فواز الفواز «سال» كبطل وطني للخدمات اللوجستية، ليُعاد تعيينه رئيساً في أبريل 2026م.',
+            metrics: [
+              { val: '2.544 مليار ريال', label: 'متحصلات الطرح بسعر 106 ريالات (تغطية 72 مرة)' },
+              { val: '1.708 مليار ريال', label: 'إيرادات 2025م (+5%) وصافي ربح 698 مليون ريال (+6%)' },
+              { val: '+66% عائد', label: 'إجمالي عائد المساهمين من الطرح حتى نهاية 2025م' },
+              { val: '5.2 مليار ريال', label: 'خارطة النفقات الرأسمالية (بما فيها مدينة الصقر 4.1 مليار)' }
+            ],
+            chartTitle: 'الأداء المالي لشركة سال (مليون ريال)',
+            chartBadge: 'نتائج 2024م مقابل 2025م',
+            chartType: 'bar',
+            labels: ['الإيرادات (مليون ريال)', 'صافي الربح (مليون ريال)'],
+            datasets: [
+              { label: 'العام المالي 2024م', data: [1600, 661], backgroundColor: '#1E3A63' },
+              { label: 'العام المالي 2025م', data: [1708, 698], backgroundColor: '#B89552' }
+            ]
+          }
+        },
+        scch: {
+          en: {
+            title: 'Saudi Chemical Company Holding (Tadawul: 2230)',
+            badge: 'Independent Chairman · Jan 2025 – Dec 2027',
+            summary: 'Building on six years as Board Member and Audit Committee Chairman (2019–2024), Mr. Al-Fawaz assumed the Chairmanship on January 1, 2025. In his first year as Chairman, SCCH expanded across pharmaceuticals (AJA Pharma), healthcare supplies, and explosives—delivering double-digit net income growth and doubling its cash dividend.',
+            metrics: [
+              { val: 'SAR 6.88B', label: 'FY 2025 Revenue (+7.9% YoY)' },
+              { val: 'SAR 335.3M', label: 'FY 2025 Net Income (+15% YoY)' },
+              { val: '4.9%', label: 'Expanded FY 2025 Net Profit Margin' },
+              { val: '+100%', label: 'Annual Cash Dividend Doubled to SAR 0.10/sh (May 2026)' }
+            ],
+            chartTitle: 'SCCH FY 2025 Growth Rates (%)',
+            chartBadge: 'FY 2025 YoY Growth',
+            chartType: 'bar',
+            labels: ['Revenue Growth (%)', 'Net Income Growth (%)', 'Dividend Growth (%)'],
+            datasets: [
+              { label: 'FY 2025 / May 2026 (%)', data: [7.9, 15.0, 100.0], backgroundColor: ['#1E3A63', '#127475', '#B89552'] }
+            ]
+          },
+          ar: {
+            title: 'الشركة الكيميائية السعودية القابضة (تداول: 2230)',
+            badge: 'رئيس مجلس إدارة مستقل · يناير 2025 – ديسمبر 2027م',
+            summary: 'استناداً إلى ست سنوات عضواً بمجلس الإدارة ورئيساً للجنة المراجعة (2019–2024م)، تولى رئاسة المجلس في 1 يناير 2025م، وحققت الشركة في عامه الأول نمواً مزدوج الرقم في صافي الربح مع مضاعفة التوزيعات النقدية.',
+            metrics: [
+              { val: '6.88 مليار ريال', label: 'إيرادات العام المالي 2025م (+7.9%)' },
+              { val: '335.3 مليون ريال', label: 'صافي دخل العام المالي 2025م (+15%)' },
+              { val: '4.9%', label: 'هامش صافي الربح في 2025م' },
+              { val: '+100%', label: 'مضاعفة التوزيع النقدي إلى 0.10 ريال للسهم (مايو 2026م)' }
+            ],
+            chartTitle: 'معدلات نمو الكيميائية السعودية القابضة (%)',
+            chartBadge: 'نمو 2025م ومايو 2026م',
+            chartType: 'bar',
+            labels: ['نمو الإيرادات (%)', 'نمو صافي الدخل (%)', 'نمو التوزيعات (%)'],
+            datasets: [
+              { label: 'النسبة المئوية (%)', data: [7.9, 15.0, 100.0], backgroundColor: ['#1E3A63', '#127475', '#B89552'] }
+            ]
+          }
+        },
+        maadaniyah: {
+          en: {
+            title: 'Maadaniyah — National Metal Mfg. & Casting Co. (Tadawul: 2220)',
+            badge: 'Non-Executive Chairman · Jun 2026 – May 2030',
+            summary: 'On June 8, 2026, the Board of Directors of Maadaniyah appointed Mr. Al-Fawaz as Chairman for a four-year term running through May 24, 2030, extending his industrial finance, operational discipline, and metallurgy governance stewardship into Saudi Arabia’s manufacturing sector.',
+            metrics: [
+              { val: 'Jun 8, 2026', label: 'Appointment Date as Chairman of the Board' },
+              { val: '4-Year Term', label: 'Mandate Running Through May 24, 2030' },
+              { val: 'Tadawul: 2220', label: 'Listed Saudi Industrial Metallurgy Enterprise' },
+              { val: '3rd Listed Chair', label: 'Alongside SAL (4263) & SCCH (2230)' }
+            ],
+            chartTitle: 'Active Governance Portfolio Composition',
+            chartBadge: 'Verified Dec 2026 (8 Roles)',
+            chartType: 'doughnut',
+            labels: ['Listed Chairmanships (3)', 'Industrial & Energy Boards (2)', 'National & V2030 Audit Committees (3)'],
+            datasets: [
+              { label: 'Active Roles', data: [3, 2, 3], backgroundColor: ['#B89552', '#0F1E36', '#127475'], borderWidth: 0 }
+            ]
+          },
+          ar: {
+            title: 'الشركة الوطنية لتصنيع وسبك المعادن — معدنية (تداول: 2220)',
+            badge: 'رئيس مجلس إدارة غير تنفيذي · يونيو 2026 – مايو 2030م',
+            summary: 'في 8 يونيو 2026م، قرر مجلس إدارة شركة «معدنية» تعيين الأستاذ فواز الفواز رئيساً لمجلس الإدارة لدورة مدتها أربع سنوات تنتهي في 24 مايو 2030م، لتعزيز الحوكمة والانضباط المالي في القاعدة الصناعية المعدنية بالمملكة.',
+            metrics: [
+              { val: '8 يونيو 2026م', label: 'تاريخ التعيين رئيساً لمجلس الإدارة' },
+              { val: 'دورة 4 سنوات', label: 'تمتد حتى 24 مايو 2030م' },
+              { val: 'تداول: 2220', label: 'شركة مدرجة في قطاع تصنيع وسبك المعادن' },
+              { val: 'ثالث رئاسة مدرجة', label: 'إلى جانب سال (4263) والكيميائية (2230)' }
+            ],
+            chartTitle: 'توزيع محفظة الحوكمة النشطة (8 مناصب)',
+            chartBadge: 'موثق ديسمبر 2026م',
+            chartType: 'doughnut',
+            labels: ['رئاسات شركات مدرجة (3)', 'مجالس صناعة وطاقة (2)', 'لجان مراجعة وطنية ورؤية 2030 (3)'],
+            datasets: [
+              { label: 'المناصب النشطة', data: [3, 2, 3], backgroundColor: ['#B89552', '#0F1E36', '#127475'], borderWidth: 0 }
+            ]
+          }
+        }
+      };
+
+      const PAST_BOARDS = [
+        { en: ['Capital Market Authority (CMA)', 'Member, Consultancy / Advisory Committee', 'Two consecutive terms (incl. 2016–2017)', 'Advised Saudi Arabia’s capital markets regulator on governance and corporate standards.'], ar: ['هيئة السوق المالية (CMA)', 'عضو اللجنة الاستشارية', 'دورتان متتاليتان (منها 2016–2017م)', 'تقديم المشورة التنظيمية حول حوكمة الشركات ومعايير السوق المالية.'] },
+        { en: ['SOCPA', 'Member, IFRS Transition & Education Committees', 'Historic tenure', 'Contributed to the Kingdom’s transition to IFRS and accounting education.'], ar: ['الهيئة السعودية للمراجعين والمحاسبين (سوكبا)', 'عضو لجنة التحول للمعايير الدولية (IFRS) ولجنة التعليم', 'فترة تاريخية', 'الإسهام في تحول المملكة لمعايير التقارير المالية الدولية وتطوير التعليم المحاسبي.'] },
+        { en: ['Gulf Petrochemicals & Chemicals Assoc. (GPCA)', 'Board Member; Responsible Care & HSE Steering', 'Until Oct 2026', 'Represented Saudi petrochemicals regionally; formally thanked by GPCA upon Oct 2026 retirement.'], ar: ['الاتحاد الخليجي للبتروكيماويات والكيماويات (جيبكا)', 'عضو مجلس الإدارة ولجان الرعاية المسؤولة والسلامة', 'حتى أكتوبر 2026م', 'تمثيل صناعة البتروكيماويات السعودية إقليمياً مع إشادة رسمية من الاتحاد.'] },
+        { en: ['Saudi Airlines Cargo Co. (Saudia Cargo)', 'Chairman of the Board', 'Jan 2016 – 2021', 'Chaired the national air-cargo carrier during the strategic launch of SAL.'], ar: ['شركة الخطوط السعودية للشحن (السعودية للشحن)', 'رئيس مجلس الإدارة', 'يناير 2016 – 2021م', 'قيادة مجلس إدارة الناقل الوطني للشحن الجوي خلال التأسيس الاستراتيجي لشركة سال.'] },
+        { en: ['Rua Al Madinah Holding Company', 'Board Member & Audit Committee Chairman', '2018 – 2021', 'Board and audit committee leadership for major Madinah development holding enterprise.'], ar: ['شركة رؤى المدينة القابضة', 'عضو مجلس الإدارة ورئيس لجنة المراجعة', '2018 – 2021م', 'القيادة الرقابية ومجلس الإدارة لمشروع التطوير الحضري الكبرى بالمدينة المنورة.'] },
+        { en: ['Yanbu National Petrochemical Co. (YANSAB)', 'Vice Chairman & Audit Committee Chairman', '2007–2012 & 2013–Mar 2015', 'Board and audit leadership at one of Saudi Arabia’s largest listed petrochemical complexes.'], ar: ['شركة ينبع الوطنية للبتروكيماويات (ينساب)', 'نائب رئيس مجلس الإدارة ورئيس لجنة المراجعة', '2007–2012 و2013–مارس 2015م', 'الحوكمة ولجنة المراجعة في أحد أكبر المجمعات البتروكيماوية المدرجة.'] },
+        { en: ['Malath Cooperative Insurance Company', 'Board Member & Audit Committee Chairman', '2016 – 2019', 'Financial services governance and insurance risk oversight.'], ar: ['شركة ملاذ للتأمين التعاوني', 'عضو مجلس الإدارة ورئيس لجنة المراجعة', '2016 – 2019م', 'حوكمة الخدمات المالية والرقابة على مخاطر التأمين.'] },
+        { en: ['Aluminium Bahrain (ALBA)', 'Board Member & Audit Committee Member', 'Jan – Mar 2015', 'Cross-border GCC metals board representation (representing SABIC).'], ar: ['ألمنيوم البحرين (ألبا)', 'عضو مجلس الإدارة وعضو لجنة المراجعة', 'يناير – مارس 2015م', 'تمثيل سابك في مجلس إدارة قطاع المعادن الخليجي.'] },
+        { en: ['Aljazira Capital & Astra Mining', 'Chairman of the Board (Risk Chair at Aljazira)', 'Historic tenures', 'Capital markets, risk oversight, and mining governance leadership.'], ar: ['الجزيرة كابيتال وأسترا للتعدين', 'رئيس مجلس الإدارة (ورئيس لجنة المخاطر بالجزيرة كابيتال)', 'فترات سابقة', 'قيادة الحوكمة في أسواق المال وإدارة المخاطر وقطاع التعدين.'] },
+        { en: ['SABIC Domestic & Global Affiliates', 'Board Member (Netherlands, India, KSA)', 'During SABIC tenure', 'SABIC Capital Netherlands, SABIC R&D India, Petrokemya, and Ibn Al-Baytar oversight.'], ar: ['شركات سابك التابعة المحلية والعالمية', 'عضو مجلس إدارة (هولندا، الهند، المملكة)', 'خلال فترة سابك', 'سابك كابيتال هولندا، سابك للأبحاث الهند، بتروكيميا، وابن البيطار.'] }
+      ];
+
+      const AWARDS = [
+        { year: '2024 & 2025', en: { cat: 'Individual ESG Ranking', title: '#7 — The Middle East’s Sustainability Leaders', body: 'Forbes Middle East (Consecutive Top-10 Recognition)' }, ar: { cat: 'تصنيف الاستدامة الفردي', title: 'المرتبة السابعة — قادة الاستدامة في الشرق الأوسط', body: 'مجلة فوربس الشرق الأوسط (لعامين متتاليين)' } },
+        { year: '2025 – 2026', en: { cat: 'Executive Lists', title: 'Inspiring Leaders Power List & Listed Chairs', body: 'Arabian Business, The Global Economics & Arabian.CEO' }, ar: { cat: 'قوائم القيادة التنفيذية', title: 'قائمة القادة الملهمين ورؤساء الشركات المدرجة', body: 'أريبيان بزنس، ذا غلوبال إيكونوميكس، وأريبيان سي إي أو' } },
+        { year: '2024', en: { cat: 'Tasnee Corporate Excellence', title: 'Two National CSR Awards', body: 'Ministry of HRSD (CSR Best Practices & Best in Business Services)' }, ar: { cat: 'التميز المؤسسي — تصنيع', title: 'جائزتان في المسؤولية الاجتماعية', body: 'وزارة الموارد البشرية والتنمية الاجتماعية' } },
+        { year: '2024', en: { cat: 'Innovation & Supply Chain', title: 'SAP Signavio, GPCA, IPSC & Two CIPS Awards', body: 'Process Transformation, Supply Chain, Digital Tech & Talent Development' }, ar: { cat: 'الابتكار وسلاسل الإمداد', title: 'جوائز SAP وGPCA وIPSC وجائزتا CIPS', body: 'التحول الرقمي، ابتكار سلاسل الإمداد، وتطوير المواهب' } },
+        { year: '2024', en: { cat: 'Governance & Workplace', title: 'Best Employers & Highest Internal Audit Tier', body: 'Top Employers Institute; Saudi Association of Internal Auditors' }, ar: { cat: 'الحوكمة وبيئة العمل', title: 'أفضل جهات العمل وأعلى تصنيف للمراجعة الداخلية', body: 'معهد أفضل جهات العمل؛ الجمعية السعودية للمراجعين الداخليين' } },
+        { year: 'SAL Tenure', en: { cat: 'SAL Corporate Excellence', title: 'Ministry of HRSD Labor Award', body: 'Localization Track under SAL Chairmanship' }, ar: { cat: 'التميز المؤسسي — سال', title: 'جائزة العمل — مسار التوطين', body: 'وزارة الموارد البشرية والتنمية الاجتماعية' } }
+      ];
+
+      const PRINCIPLES = [
+        { num: '01', en: { t: 'Information-Driven Execution', d: 'Secure accurate information through reliable systems and trusted people, make a clear decision, and personally supervise execution.' }, ar: { t: 'القرار المبني على المعلومة', d: 'البحث عن المعلومة الصحيحة عبر أنظمة موثوقة وفرق أمينة، ثم اتخاذ القرار والإشراف المباشر على تنفيذه.' } },
+        { num: '02', en: { t: 'Board Discipline vs. Management', d: 'Boards focus on long-term strategy, succession, and risk without operational interference; executives focus on controllable internal levers.' }, ar: { t: 'توازن المجلس والإدارة', d: 'تركيز المجلس على الاستراتيجية والتعاقب والمخاطر دون تدخل تشغيلي، وتركيز الإدارة على الكفاءة وضبط التكاليف.' } },
+        { num: '03', en: { t: 'Humility & Partnerships', d: 'No organization knows everything—listen closely to customers and grow jointly with global partners like LyondellBasell, Toho Titanium, and Bayegan.' }, ar: { t: 'التواضع والشراكات العالمية', d: 'الإنصات المستمر للعملاء والنمو المشترك مع الشركاء العالميين مثل ليوندل باسل وتوهو تيتانيوم وبايغان.' } },
+        { num: '04', en: { t: 'Future-Proofing Youth', d: 'Prepare young Saudi talent for industrial automation by cultivating communication, positive thinking, professional intelligence, and adaptability.' }, ar: { t: 'تمكين الشباب للأتمتة', d: 'تأهيل الكفاءات السعودية الشابة لعصر الأتمتة عبر مهارات التواصل والتفكير الإيجابي والمرونة المهنية.' } },
+        { num: '05', en: { t: 'Grounded Stewardship', d: 'Shaped by his agricultural roots in Al-Yamamah—treating patience, integrity, and hands-on diligence as enduring executive virtues.' }, ar: { t: 'الأمانة والصبر التنفيذي', d: 'قيم مستمدة من نشأته الزراعية في اليمامة تضع الصبر والنزاهة والمتابعة الميدانية في صميم القيادة.' } }
+      ];
+
+      const QUOTES = [
+        {
+          en: '“To make a correct decision, you must search for the correct information that leads you to make the decision, then make the decision and supervise its implementation.”',
+          ar: '«لاتخاذ قرار صحيح يجب أن تبحث عن المعلومة الصحيحة التي تقودك لاتخاذ القرار ثم تتخذ القرار وتشرف على تنفيذه.»',
+          sourceEn: 'Podcast Al-Ghurfa — Riyadh Chamber',
+          sourceAr: 'بودكاست الغرفة — غرفة الرياض',
+          topicEn: 'Decision-Making & Execution',
+          topicAr: 'صناعة القرار والتنفيذ'
+        },
+        {
+          en: '“Our ambition is clear: to take the industry forward while creating value for our stakeholders and contributing meaningfully to the future of Saudi Arabia. Our growth initiatives are closely aligned with the Saudi Vision 2030 road map, and I’m excited for the role we’ll play in shaping the economic future.”',
+          ar: '«طموحنا واضح: الارتقاء بالصناعة مع خلق قيمة لأصحاب المصلحة والإسهام الفاعل في مستقبل المملكة العربية السعودية، بما يتوافق تماماً مع خارطة طريق رؤية السعودية 2030.»',
+          sourceEn: 'The CEO Magazine',
+          sourceAr: 'مجلة The CEO Magazine',
+          topicEn: 'Saudi Vision 2030 & National Purpose',
+          topicAr: 'رؤية السعودية 2030 والرسالة الوطنية'
+        },
+        {
+          en: '“Tasnee’s values are guided by excellence, teamwork, integrity and seeking knowledge... I was fortunate to be surrounded by a talented and dedicated team, poised to lead the company to new heights and drive its next phase of growth.”',
+          ar: '«تقوم قيم تصنيع على التميز والعمل الجماعي والنزاهة وطلب المعرفة... وقد كنت محظوظاً بالعمل محاطاً بفريق موهوب ومتفانٍ قادر على قيادة الشركة إلى آفاق جديدة.»',
+          sourceEn: 'The CEO Magazine',
+          sourceAr: 'مجلة The CEO Magazine',
+          topicEn: 'Core Values & Teams',
+          topicAr: 'القيم المؤسسية وفرق العمل'
+        },
+        {
+          en: '“We don’t claim to know everything, so we need all available resources and knowledge to achieve our goals. We think and act together with our partners and help them grow with us through effective communication, proper planning and education.”',
+          ar: '«لا ندّعي أننا نعرف كل شيء، ولذلك نحتاج إلى كل الموارد والمعارف المتاحة لتحقيق أهدافنا؛ نفكر ونعمل مع شركائنا ونساعدهم على النمو معنا عبر التواصل الفعال والتخطيط السليم.»',
+          sourceEn: 'The CEO Magazine',
+          sourceAr: 'مجلة The CEO Magazine',
+          topicEn: 'Partnerships & Humility',
+          topicAr: 'الشراكات والتواضع المؤسسي'
+        },
+        {
+          en: '“Our battery recycling program is another shining example of sustainability in action. We produce 1.5 million car batteries annually and recycle old batteries, recovering valuable materials like lead, plastic and polypropylene. The recycled polypropylene is then used to manufacture over one million plastic pallets, replacing traditional wooden pallets and reducing waste.”',
+          ar: '«يمثل برنامج إعادة تدوير البطاريات نموذجاً عملياً للاستدامة؛ ننتج 1.5 مليون بطارية سيارات سنوياً ونعيد تدوير البطاريات المستعملة لاسترجاع الرصاص والبولي بروبيلين وتصنيع أكثر من مليون طبلية بلاستيكية بديلة عن الخشبية.»',
+          sourceEn: 'The CEO Magazine',
+          sourceAr: 'مجلة The CEO Magazine',
+          topicEn: 'Circular Economy in Action',
+          topicAr: 'الاقتصاد الدائري في الميدان'
+        },
+        {
+          en: '“We view challenges as opportunities for growth... Our commitment to transparency, governance, and operational excellence enables us to maintain the trust of our stakeholders.”',
+          ar: '«ننظر إلى التحديات باعتبارها فرصاً للنمو... إن التزامنا بالشفافية والحوكمة والتميز التشغيلي يمكّننا من الحفاظ على ثقة أصحاب المصلحة.»',
+          sourceEn: 'Inside Saudi',
+          sourceAr: 'منصة Inside Saudi',
+          topicEn: 'Overcoming Challenges & Governance',
+          topicAr: 'الحوكمة ومواجهة التحديات'
+        },
+        {
+          en: '“The transaction enables Tasnee to enhance its capital structure and redirect capital towards Tasnee’s long-term strategic objectives and delivering sustainable value creation for our shareholders.”',
+          ar: '«تمكّن هذه الصفقة شركة تصنيع من تعزيز هيكلها الرأسمالي وإعادة توجيه رأس المال نحو أهدافها الاستراتيجية طويلة الأجل وتحقيق قيمة مستدامة لمساهمينا.»',
+          sourceEn: 'Law Middle East (April 2026 — Al Rowad Transaction)',
+          sourceAr: 'Law Middle East (أبريل 2026م — صفقة الرواد)',
+          topicEn: 'Strategic Capital Discipline',
+          topicAr: 'انضباط رأس المال الاستراتيجي'
+        },
+        {
+          en: '“Our governance framework is founded on the principles of transparency, accountability, and a steadfast commitment to sustainable growth... As we align with Saudi Arabia’s Vision 2030, we reaffirm our commitment to our role as the National Logistics Champion.”',
+          ar: '«يرتكز إطار الحوكمة لدينا على مبادئ الشفافية والمساءلة والالتزام الراسخ بالنمو المستدام... وتماشياً مع رؤية السعودية 2030 نؤكد التزامنا بدورنا كبطل وطني للخدمات اللوجستية.»',
+          sourceEn: 'SAL Integrated Annual Report 2024',
+          sourceAr: 'التقرير السنوي المتكامل لشركة سال 2024م',
+          topicEn: 'Governance & SAL’s National Mission',
+          topicAr: 'الحوكمة ورسالة سال الوطنية'
+        },
+        {
+          en: '“Industrial jobs are moving faster toward automation, especially in repetitive operations, where robots are expected to enter and will not exist in the coming years.”',
+          ar: '«الوظائف الصناعية تنتقل بشكل أسرع إلى الأتمتة خصوصا في العمليات المتكررة، التي ينتظر أن يدخل عليها الروبوت ولن تكون موجودة في السنوات القادمة.»',
+          sourceEn: 'Podcast Al-Ghurfa — Riyadh Chamber',
+          sourceAr: 'بودكاست الغرفة — غرفة الرياض',
+          topicEn: 'Automation & Future Workforce',
+          topicAr: 'الأتمتة ومستقبل القوى العاملة'
+        }
+      ];
+
+      const MEDIA_ITEMS = [
+        { type: 'forum', date: 'Jan 2026', en: { outlet: '5th Future Minerals Forum (Riyadh)', format: 'High-Level Forum', desc: 'Represented Tasnee as Strategic Sponsor alongside Minister Bandar Al-Khorayef on mining & downstream value chains.' }, ar: { outlet: 'مؤتمر التعدين الدولي الخامس (الرياض)', format: 'مشاركة قيادية', desc: 'مثّل تصنيع كراعٍ استراتيجي بحضور الوزير بندر الخريف حول سلاسل قيمة التعدين والصناعات التحويلية.' } },
+        { type: 'forum', date: 'Dec 2025', en: { outlet: '19th GPCA Forum & Youth Forum (Bahrain)', format: 'Featured Panel Speaker', desc: 'Panel: “Future-Proofing the Petrochemical Industry: The CEO Vision for Youth Empowerment”.' }, ar: { outlet: 'منتدى جيبكا التاسع عشر ومنتدى الشباب (البحرين)', format: 'متحدث رئيسي في جلسة حوارية', desc: 'جلسة: «تحصين صناعة البتروكيماويات للمستقبل: رؤية الرؤساء التنفيذيين لتمكين الشباب».' } },
+        { type: 'broadcast', date: '2025', url: 'https://www.youtube.com/watch?v=hIwtASgmU54', en: { outlet: 'Podcast Al-Ghurfa (Riyadh Chamber)', format: '43-Min Video & Audio Podcast', desc: 'Deep biography covering Al-Yamamah roots, SABIC Exit 8 sukuk, Tasnee turnaround, and governance.' }, ar: { outlet: 'بودكاست الغرفة (غرفة الرياض)', format: 'بودكاست مرئي وصوتي (43 دقيقة)', desc: 'سيرة متعمقة حول النشأة في اليمامة، وصكوك مخرج 8، وتحول تصنيع، وفلسفة الحوكمة.' } },
+        { type: 'interview', date: 'Jan 2025', en: { outlet: 'Inside Saudi (with Sir Martyn Lewis)', format: 'Executive Print Interview', desc: '“Growing with the Vision” — Tasnee’s evolution since 1985, Toho Titanium JV, and 50,000+ shareholders.' }, ar: { outlet: 'Inside Saudi (مع السير مارتن لويس)', format: 'حوار تنفيذي مطوّل', desc: '«النمو مع الرؤية» — مسيرة تصنيع منذ 1985م، ومشروع توهو تيتانيوم، وأكثر من 50 ألف مساهم.' } },
+        { type: 'interview', date: '2024–2025', en: { outlet: 'The CEO Magazine', format: 'Feature Cover Profile', desc: '“Right Place, Right Time” — Integrated industrial model, circular battery recycling, and Vision 2030.' }, ar: { outlet: 'مجلة The CEO Magazine', format: 'ملف غلاف تنفيذي', desc: '«في المكان والزمان الصحيحين» — النموذج الصناعي المتكامل، وتدوير البطاريات، ورؤية 2030.' } },
+        { type: 'interview', date: '2024 & 2025', en: { outlet: 'Forbes Middle East', format: 'Ranking Profile (#7 Both Years)', desc: 'The Middle East’s Sustainability Leaders 2024 & 2025 — verified GHG, solar, and circularity metrics.' }, ar: { outlet: 'فوربس الشرق الأوسط', format: 'تصنيف المرتبة السابعة لعامين', desc: 'قادة الاستدامة في الشرق الأوسط 2024م و2025م بمؤشرات موثقة للطاقة الشمسية وخفض الكربون.' } },
+        { type: 'broadcast', date: '2024 – Mar 2026', en: { outlet: 'Al Arabiya, CNBC Arabia, Asharq & Argaam', format: 'Exclusive Broadcast Interviews', desc: 'Debt restructuring (~SAR 1B cut), core petrochemical refocusing, and global shipping resilience.' }, ar: { outlet: 'العربية، CNBC عربية، الشرق وأرقام', format: 'لقاءات تلفزيونية ومالية حصرية', desc: 'إعادة هيكلة الديون (خفض مليار ريال)، والتركيز على البتروكيماويات الأساسية، ومرونة الشحن.' } },
+        { type: 'report', date: 'Mar 2025', en: { outlet: 'SAL & Tasnee Annual Reports 2024', format: 'Chairman & CEO Messages', desc: '“Navigating the Fast Track” (SAL Chairman’s Message) and Tasnee’s strategic growth & ESG roadmap.' }, ar: { outlet: 'التقارير السنوية لـ«سال» و«تصنيع» 2024م', format: 'رسائل رئيس المجلس والرئيس التنفيذي', desc: 'كلمة رئيس مجلس إدارة سال وخارطة النمو والاستدامة في التقرير السنوي لتصنيع.' } }
+      ];
+
+      const ENDORSEMENTS = [
+        {
+          en: {
+            quote: '“Under the leadership of CEO Fawaz Al Fawaz, Tasnee continues to foster a culture of operational excellence, innovation and agility – values that are clearly reflected in the way our teams seamlessly work. Tasnee has always been a steadfast partner, delivering value across every aspect of our trust-based collaboration.”',
+            author: 'Burcu Olcay Üstüner',
+            role: 'CEO, BAYEGAN (Exclusive Distributor in Türkiye · The CEO Magazine)'
+          },
+          ar: {
+            quote: '«تحت قيادة الرئيس التنفيذي فواز الفواز، تواصل تصنيع ترسيخ ثقافة التميز التشغيلي والابتكار والمرونة — وهي قيم تنعكس بوضوح في انسجام فرق عملنا وشراكتنا الراسخة القائمة على الثقة.»',
+            author: 'بورجو أولجاي أوستونر',
+            role: 'الرئيس التنفيذي لشركة بايغان (الموزع الحصري في تركيا · مجلة The CEO Magazine)'
+          }
+        },
+        {
+          en: {
+            quote: '“The Board of Directors extends its sincere thanks and appreciation to Mr. Fawaz Al-Fawaz for his role and exceptional efforts in improving the performance of the Company during his tenure.”',
+            author: 'Tasnee Board of Directors',
+            role: 'Official Saudi Exchange (Tadawul) Resolution · August 17, 2026'
+          },
+          ar: {
+            quote: '«يتقدم مجلس الإدارة بخالص الشكر والتقدير للأستاذ فواز الفواز على دوره وجهوده الاستثنائية في تحسين أداء الشركة خلال فترة توليه منصب الرئيس التنفيذي.»',
+            author: 'مجلس إدارة شركة التصنيع الوطنية (تصنيع)',
+            role: 'إفصاح رسمي في السوق المالية السعودية (تداول) · 17 أغسطس 2026م'
+          }
+        },
+        {
+          en: {
+            quote: '“GPCA formally thanks outgoing Board Member Fawaz Al-Fawaz for his valuable contribution, dedication and leadership, serving on the GPCA Board.”',
+            author: 'Gulf Petrochemicals & Chemicals Association (GPCA)',
+            role: 'Official Institutional Tribute · October 27, 2026'
+          },
+          ar: {
+            quote: '«يعرب الاتحاد الخليجي للبتروكيماويات والكيماويات (جيبكا) عن شكره الرسمي لعضو مجلس الإدارة السابق فواز الفواز على مساهماته القيمة وتفانيه وقيادته خلال عضويته في المجلس.»',
+            author: 'الاتحاد الخليجي للبتروكيماويات والكيماويات (جيبكا)',
+            role: 'إشادة مؤسسية رسمية · 27 أكتوبر 2026م'
+          }
+        }
+      ];
+
+      // App State
+      const state = {
+        lang: 'en',
+        activeEra: 'sabic',
+        govFilter: 'all',
+        caseStudy: 'sal',
+        archiveOpen: false,
+        quoteIndex: 0,
+        mediaFilter: 'all'
+      };
+
+      try {
+        const savedLang = localStorage.getItem('faf_website_lang');
+        if (savedLang === 'ar' || savedLang === 'en') state.lang = savedLang;
+      } catch (e) {}
+
+      let govChartInstance = null;
+
+      function applyLanguage() {
+        const l = state.lang;
+        const dict = I18N[l];
+        document.documentElement.lang = l;
+        document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+        document.title = dict.title;
+
+        const setEl = (id, text) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = text;
+        };
+        setEl('brandMonogram', dict.brandMonogram);
+        setEl('brandName', dict.brandName);
+        setEl('brandSub', dict.brandSub);
+        setEl('portraitMonogram', dict.portraitMonogram);
+        setEl('langToggleLabel', dict.langToggle);
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key] !== undefined) {
+            if (key === 'archive.jvNote') {
+              el.innerHTML = dict[key];
+            } else {
+              el.textContent = dict[key];
+            }
+          }
+        });
+
+        renderBio();
+        renderEraTabs();
+        renderEraDetail();
+        renderGovFilters();
+        renderGovCards();
+        renderCaseTabs();
+        renderCaseStudy();
+        renderArchiveTable();
+        renderAwards();
+        renderPrinciples();
+        renderQuote();
+        renderMediaFilters();
+        renderMediaGrid();
+        renderEndorsements();
+        renderPressBioModal();
+
+        if (window.lucide) {
+          window.lucide.createIcons();
+        }
+      }
+
+      function renderBio() {
+        const container = document.getElementById('bioParagraphs');
+        if (!container) return;
+        container.innerHTML = BIO_COPY[state.lang].map((p) => `<p>${p}</p>`).join('');
+      }
+
+      function renderEraTabs() {
+        document.querySelectorAll('.era-tab').forEach((btn) => {
+          const active = btn.getAttribute('data-era') === state.activeEra;
+          btn.className = 'era-tab text-start p-4 rounded-xl border transition-all cursor-pointer ' +
+            (active
+              ? 'bg-navy-900 text-white border-gold shadow-md'
+              : 'bg-white text-navy-900 border-slate-200 hover:border-gold/60');
+        });
+      }
+
+      function renderEraDetail() {
+        const panel = document.getElementById('eraDetailPanel');
+        if (!panel) return;
+        const era = ERAS[state.activeEra];
+        const d = era[state.lang];
+        const rolesTitle = state.lang === 'ar' ? 'المناصب التنفيذية' : 'Executive Positions';
+        const highlightsTitle = state.lang === 'ar' ? 'أبرز الإنجازات الموثقة' : 'Verified Landmark Outcomes';
+
+        panel.innerHTML = `
+          <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-8">
+            <div class="lg:w-7/12 space-y-4">
+              <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-gold-dark">
+                <span>${era.period}</span>
+                <span>·</span>
+                <span>${d.org}</span>
+              </div>
+              <h4 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900">${d.title}</h4>
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed">${d.summary}</p>
+              <div class="pt-3">
+                <div class="text-xs font-semibold uppercase tracking-wider text-navy-900 mb-2.5">${rolesTitle}</div>
+                <ul class="space-y-2 text-sm text-slate-700">
+                  ${d.roles.map((r) => `<li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span><span>${r}</span></li>`).join('')}
+                </ul>
+              </div>
+            </div>
+            <div class="lg:w-5/12 bg-white rounded-xl border border-slate-200 p-6 space-y-3">
+              <div class="text-xs font-semibold uppercase tracking-wider text-teal-esg">${highlightsTitle}</div>
+              <ul class="space-y-3 text-sm text-slate-700">
+                ${d.highlights.map((h) => `<li class="flex items-start gap-2.5 pb-3 border-b border-slate-100 last:border-0 last:pb-0"><i data-lucide="check-circle-2" class="w-4 h-4 text-gold-dark shrink-0 mt-0.5"></i><span>${h}</span></li>`).join('')}
+              </ul>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderGovFilters() {
+        document.querySelectorAll('.gov-filter-btn').forEach((btn) => {
+          const active = btn.getAttribute('data-gov-filter') === state.govFilter;
+          btn.className = 'gov-filter-btn px-4 py-2 rounded-full text-xs font-semibold border transition-colors cursor-pointer ' +
+            (active
+              ? 'bg-navy-900 text-gold-light border-navy-900'
+              : 'bg-white text-navy-900 border-slate-300 hover:border-gold');
+        });
+      }
+
+      function renderGovCards() {
+        const grid = document.getElementById('govCardsGrid');
+        if (!grid) return;
+        const filtered = state.govFilter === 'all'
+          ? GOVERNANCE_ROLES
+          : GOVERNANCE_ROLES.filter((r) => r.category === state.govFilter);
+
+        grid.innerHTML = filtered.map((item) => {
+          const d = item[state.lang];
+          const badgeColor = item.category === 'chairmanship'
+            ? 'bg-navy-900 text-gold-light'
+            : item.category === 'audit'
+              ? 'bg-teal-light text-teal-esg'
+              : 'bg-gold-pale text-gold-dark';
+          return `
+            <div class="card-elevated bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="px-2.5 py-0.5 rounded text-[11px] font-semibold ${badgeColor}">${item.ticker}</span>
+                </div>
+                <h4 class="font-serif text-xl font-semibold text-navy-900 leading-snug">${d.org}</h4>
+                <div class="text-xs font-semibold text-gold-dark mt-1.5">${d.role}</div>
+                <p class="text-xs text-slate-600 mt-3 leading-relaxed">${d.sector}</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500 font-medium">${d.tenure}</div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderCaseTabs() {
+        document.querySelectorAll('.case-tab').forEach((btn) => {
+          const active = btn.getAttribute('data-case') === state.caseStudy;
+          btn.className = 'case-tab px-4 py-2 rounded-lg text-xs font-semibold border transition-colors cursor-pointer ' +
+            (active
+              ? 'bg-navy-900 text-gold-light border-navy-900'
+              : 'bg-ivory text-navy-900 border-slate-200 hover:border-gold');
+        });
+      }
+
+      function renderCaseStudy() {
+        const content = document.getElementById('caseStudyContent');
+        const chartTitleEl = document.getElementById('chartTitle');
+        const chartBadgeEl = document.getElementById('chartBadge');
+        if (!content) return;
+
+        const data = CASE_STUDIES[state.caseStudy][state.lang];
+        if (chartTitleEl) chartTitleEl.textContent = data.chartTitle;
+        if (chartBadgeEl) chartBadgeEl.textContent = data.chartBadge;
+
+        content.innerHTML = `
+          <div>
+            <div class="text-xs font-semibold text-teal-esg uppercase tracking-wider">${data.badge}</div>
+            <h4 class="font-serif text-2xl sm:text-3xl font-semibold text-navy-900 mt-1">${data.title}</h4>
+          </div>
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">${data.summary}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            ${data.metrics.map((m) => `
+              <div class="p-4 rounded-xl bg-ivory border border-slate-200/80">
+                <div class="font-serif text-2xl font-semibold text-navy-900">${m.val}</div>
+                <div class="text-xs text-slate-600 mt-1">${m.label}</div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+
+        const canvas = document.getElementById('governanceChart');
+        if (canvas && window.Chart) {
+          if (govChartInstance) {
+            govChartInstance.destroy();
+          }
+          const isDoughnut = data.chartType === 'doughnut';
+          govChartInstance = new Chart(canvas.getContext('2d'), {
+            type: data.chartType,
+            data: {
+              labels: data.labels,
+              datasets: data.datasets
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: {
+                  position: 'bottom',
+                  labels: {
+                    font: { family: state.lang === 'ar' ? 'IBM Plex Sans Arabic' : 'Inter', size: 11 },
+                    color: '#1E293B',
+                    boxWidth: 12
+                  }
+                }
+              },
+              scales: isDoughnut ? {} : {
+                y: {
+                  beginAtZero: true,
+                  grid: { color: 'rgba(15, 30, 54, 0.06)' },
+                  ticks: { color: '#475569', font: { size: 11 } }
+                },
+                x: {
+                  grid: { display: false },
+                  ticks: { color: '#1E293B', font: { size: 11 } }
+                }
+              }
+            }
+          });
+        }
+      }
+
+      function renderArchiveTable() {
+        const tbody = document.getElementById('archiveTableBody');
+        if (!tbody) return;
+        tbody.innerHTML = PAST_BOARDS.map((row) => {
+          const cols = row[state.lang];
+          return `
+            <tr class="hover:bg-ivory/60">
+              <td class="py-3.5 pe-4 font-semibold text-navy-900">${cols[0]}</td>
+              <td class="py-3.5 px-4 text-slate-700">${cols[1]}</td>
+              <td class="py-3.5 px-4 text-slate-500 whitespace-nowrap">${cols[2]}</td>
+              <td class="py-3.5 ps-4 text-slate-600">${cols[3]}</td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function renderAwards() {
+        const grid = document.getElementById('awardsGrid');
+        if (!grid) return;
+        grid.innerHTML = AWARDS.map((a) => {
+          const d = a[state.lang];
+          return `
+            <div class="p-5 rounded-xl bg-navy-900 border border-gold/25 hover:border-gold/60 transition-colors">
+              <div class="flex items-center justify-between gap-2 text-xs mb-2">
+                <span class="text-gold-light font-semibold uppercase tracking-wider">${d.cat}</span>
+                <span class="text-slate-400 font-mono">${a.year}</span>
+              </div>
+              <div class="font-serif text-xl font-semibold text-white leading-snug">${d.title}</div>
+              <div class="text-xs text-slate-400 mt-2">${d.body}</div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderPrinciples() {
+        const grid = document.getElementById('principlesGrid');
+        if (!grid) return;
+        grid.innerHTML = PRINCIPLES.map((p) => {
+          const d = p[state.lang];
+          return `
+            <div class="p-5 rounded-xl bg-ivory border border-slate-200 flex flex-col">
+              <span class="font-serif text-3xl font-semibold text-gold-dark/80 mb-3">${p.num}</span>
+              <h3 class="font-serif text-xl font-semibold text-navy-900 mb-2 leading-snug">${d.t}</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">${d.d}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderQuote() {
+        const q = QUOTES[state.quoteIndex];
+        const display = document.getElementById('quoteDisplay');
+        const counter = document.getElementById('quoteCounter');
+        const dots = document.getElementById('quoteDots');
+        if (!display) return;
+
+        const mainText = state.lang === 'ar' ? q.ar : q.en;
+        const source = state.lang === 'ar' ? q.sourceAr : q.sourceEn;
+        const topic = state.lang === 'ar' ? q.topicAr : q.topicEn;
+
+        display.innerHTML = `
+          <div class="text-xs font-semibold uppercase tracking-widest text-gold-light mb-3">${topic}</div>
+          <blockquote class="font-serif text-2xl sm:text-3xl text-white leading-snug italic">
+            ${mainText}
+          </blockquote>
+          <div class="mt-5 text-xs sm:text-sm text-slate-300 font-medium">— ${source}</div>
+        `;
+        if (counter) counter.textContent = `${state.quoteIndex + 1} / ${QUOTES.length}`;
+        if (dots) {
+          dots.innerHTML = QUOTES.map((_, idx) => `
+            <button type="button" data-qidx="${idx}" aria-label="Quote ${idx + 1}" class="quote-dot h-2 rounded-full transition-all cursor-pointer ${idx === state.quoteIndex ? 'w-7 bg-gold' : 'w-2 bg-white/25 hover:bg-white/50'}"></button>
+          `).join('');
+          dots.querySelectorAll('.quote-dot').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              state.quoteIndex = Number(btn.getAttribute('data-qidx'));
+              renderQuote();
+            });
+          });
+        }
+      }
+
+      function renderMediaFilters() {
+        document.querySelectorAll('.media-filter-btn').forEach((btn) => {
+          const active = btn.getAttribute('data-media-filter') === state.mediaFilter;
+          btn.className = 'media-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors cursor-pointer ' +
+            (active
+              ? 'bg-navy-900 text-gold-light border-navy-900'
+              : 'bg-white text-navy-900 border-slate-300 hover:border-gold');
+        });
+      }
+
+      function renderMediaGrid() {
+        const grid = document.getElementById('mediaGrid');
+        if (!grid) return;
+        const list = state.mediaFilter === 'all'
+          ? MEDIA_ITEMS
+          : MEDIA_ITEMS.filter((m) => m.type === state.mediaFilter);
+
+        grid.innerHTML = list.map((m) => {
+          const d = m[state.lang];
+          const watchLabel = state.lang === 'ar' ? 'مشاهدة على يوتيوب ←' : 'Watch Episode →';
+          return `
+            <div class="card-elevated bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-[11px] text-slate-500 mb-2.5">
+                  <span class="font-semibold text-gold-dark uppercase tracking-wider">${d.format}</span>
+                  <span>${m.date}</span>
+                </div>
+                <h4 class="font-serif text-xl font-semibold text-navy-900 leading-snug mb-2">${d.outlet}</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">${d.desc}</p>
+              </div>
+              ${m.url ? `<div class="mt-4 pt-3 border-t border-slate-100"><a href="${m.url}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-teal-esg hover:text-navy-900">${watchLabel}</a></div>` : ''}
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderEndorsements() {
+        const grid = document.getElementById('endorsementsGrid');
+        if (!grid) return;
+        grid.innerHTML = ENDORSEMENTS.map((e) => {
+          const d = e[state.lang];
+          return `
+            <div class="p-6 rounded-xl bg-ivory border border-slate-200 flex flex-col justify-between">
+              <p class="text-sm text-slate-700 leading-relaxed italic mb-5">${d.quote}</p>
+              <div class="pt-4 border-t border-slate-200/80">
+                <div class="font-semibold text-sm text-navy-900">${d.author}</div>
+                <div class="text-xs text-slate-500 mt-0.5">${d.role}</div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderPressBioModal() {
+        const body = document.getElementById('pressBioBody');
+        if (!body) return;
+        const isAr = state.lang === 'ar';
+        const header = isAr
+          ? { name: 'فواز بن محمد بن فواز الفواز', sub: 'قيادي صناعي ومالي، ورئيس مجالس إدارة لشركات مدرجة · الرياض، المملكة العربية السعودية', date: 'محدّث حتى ديسمبر 2026م' }
+          : { name: 'Fawaz bin Mohammed bin Fawaz Al-Fawaz', sub: 'Industrial Statesman, Corporate Governance Leader & Multi-Board Chairman · Riyadh, Saudi Arabia', date: 'Verified as of December 2026' };
+
+        body.innerHTML = `
+          <div class="border-b-2 border-gold pb-4">
+            <h2 class="font-serif text-3xl font-bold text-navy-900">${header.name}</h2>
+            <p class="text-sm text-gold-dark font-medium mt-1">${header.sub}</p>
+            <p class="text-xs text-slate-400 mt-1">${header.date}</p>
+          </div>
+          <div class="space-y-3.5 text-sm leading-relaxed text-slate-700">
+            ${BIO_COPY[state.lang].map((p) => `<p>${p}</p>`).join('')}
+          </div>
+        `;
+      }
+
+      function openModal() {
+        const m = document.getElementById('pressBioModal');
+        if (m) m.classList.remove('hidden');
+      }
+      function closeModal() {
+        const m = document.getElementById('pressBioModal');
+        if (m) m.classList.add('hidden');
+      }
+
+      function copyPressBio() {
+        const text = BIO_COPY[state.lang].map((p) => p.replace(/<[^>]+>/g, '')).join('\n\n');
+        const label = document.getElementById('copyBioLabel');
+        const finish = () => {
+          if (label) {
+            label.textContent = I18N[state.lang]['modal.copied'];
+            setTimeout(() => {
+              label.textContent = I18N[state.lang]['modal.copy'];
+            }, 2000);
+          }
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(finish).catch(() => fallbackCopy(text, finish));
+        } else {
+          fallbackCopy(text, finish);
+        }
+      }
+
+      function fallbackCopy(text, cb) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        cb();
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        // Language toggle
+        const langBtn = document.getElementById('langToggleBtn');
+        if (langBtn) {
+          langBtn.addEventListener('click', () => {
+            state.lang = state.lang === 'en' ? 'ar' : 'en';
+            try { localStorage.setItem('faf_website_lang', state.lang); } catch (e) {}
+            applyLanguage();
+          });
+        }
+
+        // Mobile menu
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileBtn && mobileMenu) {
+          mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+          });
+          document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+          });
+        }
+
+        // Era tabs
+        document.querySelectorAll('.era-tab').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.activeEra = btn.getAttribute('data-era');
+            renderEraTabs();
+            renderEraDetail();
+            if (window.lucide) window.lucide.createIcons();
+          });
+        });
+
+        // Governance filters
+        document.querySelectorAll('.gov-filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.govFilter = btn.getAttribute('data-gov-filter');
+            renderGovFilters();
+            renderGovCards();
+          });
+        });
+
+        // Case study tabs & hero jump buttons
+        document.querySelectorAll('.case-tab').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.caseStudy = btn.getAttribute('data-case');
+            renderCaseTabs();
+            renderCaseStudy();
+          });
+        });
+        document.querySelectorAll('.case-jump-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.caseStudy = btn.getAttribute('data-case-jump');
+            renderCaseTabs();
+            renderCaseStudy();
+            const target = document.getElementById('caseTabs');
+            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        });
+
+        // Archive toggle
+        const archiveBtn = document.getElementById('toggleArchiveBtn');
+        const archiveContent = document.getElementById('archiveContent');
+        const archiveIcon = document.getElementById('archiveIconWrap');
+        if (archiveBtn && archiveContent) {
+          archiveBtn.addEventListener('click', () => {
+            state.archiveOpen = !state.archiveOpen;
+            archiveContent.classList.toggle('hidden', !state.archiveOpen);
+            if (archiveIcon) archiveIcon.style.transform = state.archiveOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+          });
+        }
+
+        // Quote carousel
+        const prevQ = document.getElementById('prevQuoteBtn');
+        const nextQ = document.getElementById('nextQuoteBtn');
+        if (prevQ) {
+          prevQ.addEventListener('click', () => {
+            state.quoteIndex = (state.quoteIndex - 1 + QUOTES.length) % QUOTES.length;
+            renderQuote();
+          });
+        }
+        if (nextQ) {
+          nextQ.addEventListener('click', () => {
+            state.quoteIndex = (state.quoteIndex + 1) % QUOTES.length;
+            renderQuote();
+          });
+        }
+
+        // Media filters
+        document.querySelectorAll('.media-filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.mediaFilter = btn.getAttribute('data-media-filter');
+            renderMediaFilters();
+            renderMediaGrid();
+          });
+        });
+
+        // Press Bio modal
+        const openHeroBtn = document.getElementById('openPressBioHeroBtn');
+        const openContactBtn = document.getElementById('openPressBioContactBtn');
+        const closeBtn = document.getElementById('closePressBioBtn');
+        const copyBtn = document.getElementById('copyBioBtn');
+        const printBtn = document.getElementById('printBioBtn');
+        const modal = document.getElementById('pressBioModal');
+
+        if (openHeroBtn) openHeroBtn.addEventListener('click', openModal);
+        if (openContactBtn) openContactBtn.addEventListener('click', openModal);
+        if (closeBtn) closeBtn.addEventListener('click', closeModal);
+        if (copyBtn) copyBtn.addEventListener('click', copyPressBio);
+        if (printBtn) printBtn.addEventListener('click', () => window.print());
+        if (modal) {
+          modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+          });
+        }
+
+        // Office Inquiry Form
+        const form = document.getElementById('officeInquiryForm');
+        const errBanner = document.getElementById('formErrorBanner');
+        const okBanner = document.getElementById('formSuccessBanner');
+        if (form) {
+          form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const cat = document.getElementById('inquiryCategory').value;
+            const name = document.getElementById('senderName').value.trim();
+            const org = document.getElementById('senderOrg').value.trim();
+            const email = document.getElementById('senderEmail').value.trim();
+            const msg = document.getElementById('senderMessage').value.trim();
+
+            if (!name || !org || !email || !email.includes('@') || !msg) {
+              if (okBanner) okBanner.classList.add('hidden');
+              if (errBanner) {
+                errBanner.textContent = state.lang === 'ar'
+                  ? 'يرجى استكمال جميع الحقول الإلزامية وإدخال بريد إلكتروني رسمي صحيح.'
+                  : 'Please complete all required fields with a valid institutional email address.';
+                errBanner.classList.remove('hidden');
+              }
+              return;
+            }
+
+            if (errBanner) errBanner.classList.add('hidden');
+            const ref = 'FAF-' + Math.floor(100000 + Math.random() * 900000);
+            if (okBanner) {
+              okBanner.innerHTML = state.lang === 'ar'
+                ? `<strong>تم تسجيل طلبكم بنجاح (مرجع: ${ref}).</strong> سيتم توجيه مراسلتكم باسم <em>${name} (${org})</em> إلى مكتب الأستاذ فواز الفواز في الرياض للمراجعة الرسمية.`
+                : `<strong>Inquiry Recorded (Ref: ${ref}).</strong> Thank you, <em>${name} (${org})</em>. Your <strong>${cat}</strong> correspondence has been formatted for routing to the Executive Office in Riyadh.`;
+              okBanner.classList.remove('hidden');
+            }
+            form.reset();
+          });
+        }
+
+        applyLanguage();
+      });
+    })();
+  </script>
+</body>
+</html>
